@@ -556,7 +556,14 @@
     $('onglets').hidden = true;
     $('titre').textContent = 'Recettes de la semaine';
     if (DISTANT) {
-      v.appendChild(h('p', { class: 'vide', text: msg || 'Ouvrez le lien personnel reçu pour votre cuisine (il contient un code d\'accès).' }));
+      v.appendChild(h('p', { class: 'vide', text: msg || 'Ouvrez le lien personnel reçu pour votre cuisine, ou collez-le ci-dessous.' }));
+      v.appendChild(h('form', { class: 'saisie', onsubmit: function (e) {
+        e.preventDefault();
+        var t = e.target.elements.lien.value, mm = t.match(/c=([A-Za-z0-9]+)/) || t.trim().match(/^([A-Za-z0-9]{20,})$/);
+        if (!mm) { alert('Ce n\'est pas un lien de cuisine valide.'); return; }
+        lsSet('rc-code', mm[1]); location.hash = 'c=' + mm[1]; location.reload();
+      } }, h('input', { name: 'lien', placeholder: 'Coller le lien ici', autocomplete: 'off', 'aria-label': 'Lien personnel de la cuisine' }),
+        h('button', { class: 'btn plein', type: 'submit', text: 'Ouvrir' })));
       return;
     }
     v.appendChild(h('p', { text: 'Mode test : choisissez une cuisine.' }));
@@ -572,8 +579,11 @@
   function demarrer() {
     appliquerAffichage();
     var m = location.hash.match(/c=([A-Za-z0-9]+)/);
-    if (m) { lsSet('rc-code', m[1]); history.replaceState(null, '', location.pathname); }
+    if (m) lsSet('rc-code', m[1]);
     etat.code = lsGet('rc-code', null);
+    // Le code reste dans l'adresse : sur iPad/iPhone, « Sur l'écran d'accueil » enregistre l'adresse affichée,
+    // et l'appli installée n'a pas accès aux données de Safari.
+    if (etat.code && !m) history.replaceState(null, '', location.pathname + '#c=' + etat.code);
     var cu = lsGet('rc-cuisine', null);
     if (cu) { etat.cuisine = cu.id; etat.nomCuisine = cu.nom; appliquerAffichage(); }
 
