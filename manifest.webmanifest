@@ -1,10 +1,9 @@
 {
   "name": "Recettes de la semaine",
   "short_name": "Recettes",
-  "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "any",
   "background_color": "#15181d",
   "theme_color": "#2f6f4f",
   "lang": "fr",
