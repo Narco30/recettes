@@ -106,3 +106,6 @@ label.champ input, label.champ textarea, label.champ select { display:block; wid
   border-radius:10px; padding:10px 12px; background:var(--bg); color:var(--fg); }
 label.champ textarea { min-height:120px; }
 .lien { word-break:break-all; font-size:.8rem; background:var(--bg); padding:8px; border-radius:8px; }
+
+.bascule { display:flex; gap:10px; margin:6px 0 12px; }
+.bascule .btn { flex:1; min-height:56px; font-size:1.15rem; font-weight:700; }
