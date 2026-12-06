@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#15181d">
+<title>Recettes de la semaine</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="barre">
+  <div class="titre">
+    <h1 id="titre">Recettes</h1>
+    <p id="sousTitre" class="discret"></p>
+  </div>
+  <button id="btnReglages" class="icone" type="button" aria-label="Réglages">⚙</button>
+</header>
+<p id="sync" class="sync" hidden></p>
+<main id="vue"></main>
+<nav class="onglets" id="onglets">
+  <button type="button" data-vue="recettes" aria-current="page"><span>🍽</span>Recettes</button>
+  <button type="button" data-vue="menu"><span>📋</span>Menu <b id="nbMenu"></b></button>
+  <button type="button" data-vue="courses"><span>🛒</span>Courses <b id="nbCourses"></b></button>
+  <button type="button" data-vue="placard"><span>🧺</span>Placard</button>
+  <button type="button" data-vue="mes"><span>★</span>Mes recettes</button>
+</nav>
+<dialog id="dlg"><div id="dlgCorps"></div></dialog>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
