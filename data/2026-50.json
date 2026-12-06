@@ -7,169 +7,1732 @@
       "nom": "Notre cuisine",
       "intro": "14 plats, 2 plats sucré-salé et 2 desserts. Une recette = un seul appareil (Cookéo, Thermomix, air fryer ou four ; la casserole et la poêle ne comptent pas). Sans champignons. Les quantités sont celles de la recette d'origine ; choisissez le nombre de personnes, la liste se recalcule. Sources : 750g, pages lues le 06/12/2026.",
       "recettes": [
-        { "id": "2026-50-n01", "type": "Plat", "titre": "Paupiettes de porc à la moutarde", "appareil": "Cookéo", "duree": "27 min (sous pression 10 min)", "categorie": "Porc", "base": 4,
-          "ingredients": ["4 paupiettes de porc", "2 c. à soupe de moutarde", "10 cl de crème", "10 cl de fond de veau", "1 oignon", "1 noisette de beurre", "Sel, poivre"],
-          "etapes": ["Émincer l'oignon.", "Mode Dorer avec le beurre : faire revenir l'oignon 2 min.", "Ajouter les paupiettes, les colorer 5 min de tous les côtés, puis les sortir.", "Délayer la moutarde dans la crème, verser dans la cuve avec le fond de veau, saler légèrement, poivrer.", "Remettre les paupiettes, cuire 10 min sous pression.", "Servir avec une purée."],
-          "notes": ["La page suggère d'ajouter des champignons : non retenu."],
-          "source": { "titre": "Paupiettes de porc au Cookeo (750g)", "url": "https://www.750g.com/paupiettes-de-porc-au-cookeo-r208819.htm", "base": "source : 4 personnes" } },
-        { "id": "2026-50-n02", "type": "Plat", "titre": "Marmite espagnole (poulet, chorizo, riz)", "appareil": "Cookéo", "duree": "20 min (sous pression 6 min)", "categorie": "Poulet et chorizo", "base": 4,
-          "ingredients": ["200 g de riz", "500 g de filets de poulet", "150 g de lardons", { "t": "0,5 chorizo", "e": false }, "1 poivron rouge", "50 g de petits pois (facultatif)", "1 gousse d'ail", "2 oignons", "1 c. à café de cumin", "1 c. à café de paprika fumé", "60 cl de bouillon de volaille", "Huile d'olive, sel, poivre"],
-          "etapes": ["Hacher oignons et ail, couper le chorizo en rondelles, le poivron en lamelles, le poulet en cubes.", "Mode Dorer avec l'huile : dorer poulet, lardons et oignon 2 min.", "Ajouter l'ail et le poivron, 2 min.", "Ajouter le riz, mélanger, puis le chorizo, les petits pois, le cumin, le paprika, sel et poivre.", "Verser le bouillon, fermer : 6 min sous pression.", "Rectifier l'assaisonnement et servir."],
-          "notes": ["Paprika fumé et chorizo : choisir un chorizo doux pour un enfant."],
-          "source": { "titre": "Marmite espagnole au Cookeo (750g)", "url": "https://www.750g.com/marmite-espagnole-au-cookeo-r208870.htm", "base": "source : 4 personnes" } },
-        { "id": "2026-50-n03", "type": "Plat", "titre": "Sauté de porc moutarde et crème", "appareil": "Cookéo", "duree": "30 min (sous pression 10 min)", "categorie": "Porc", "base": 4,
-          "ingredients": ["800 g de sauté de porc", "20 cl de crème fraîche", "2 c. à soupe de moutarde", "25 cl de bouillon de légumes", "15 cl de vin blanc", "2 c. à soupe de farine", "1 gousse d'ail", "2 oignons", "2 c. à soupe d'huile d'olive", "Sel, poivre"],
-          "etapes": ["Émincer les oignons, hacher l'ail.", "Mode Dorer avec l'huile : dorer le porc et les oignons 5 min.", "Ajouter la farine, mélanger, encore 5 min.", "Ajouter le vin, l'ail et le bouillon : 10 min sous pression.", "Mélanger la moutarde et la crème, les ajouter en fin de cuisson, puis 15 min en maintien au chaud.", "Servir avec du riz."],
-          "notes": ["La page met 150 g de champignons de Paris : retirés. Le vin cuit sous pression ; le remplacer par du bouillon si vous préférez (adaptation non testée)."],
-          "source": { "titre": "Sauté de porc au Cookeo (750g)", "url": "https://www.750g.com/saute-de-porc-au-cookeo-r208874.htm", "base": "source : 4 personnes" } },
-        { "id": "2026-50-n04", "type": "Plat", "titre": "Risotto au chorizo et parmesan", "appareil": "Cookéo", "duree": "18 min (sous pression 6 min)", "categorie": "Chorizo", "base": 4,
-          "ingredients": ["250 g de riz arborio", { "t": "0,5 chorizo", "e": false }, "1 échalote", "15 cl de vin blanc", "50 cl de bouillon de légumes", "20 g de beurre", "80 g de parmesan râpé", "Sel, poivre"],
-          "etapes": ["Couper le chorizo en petits dés, hacher l'échalote.", "Mode Dorer : fondre le beurre, rissoler l'échalote 1 min.", "Ajouter le riz, rissoler 1 min.", "Ajouter le vin, le bouillon, sel, poivre et le chorizo.", "Fermer : 6 min sous pression.", "Ajouter le parmesan, mélanger et servir."],
-          "notes": ["La liste dit échalote, l'étape dit oignon : l'un ou l'autre."],
-          "source": { "titre": "Risotto au chorizo avec le Cookeo (750g)", "url": "https://www.750g.com/risotto-au-chorizo-avec-le-cookeo-r208823.htm", "base": "source : 4 personnes" } },
-        { "id": "2026-50-n05", "type": "Plat", "titre": "Chili végétarien aux haricots rouges", "appareil": "Cookéo", "duree": "28 min (sous pression 8 min)", "categorie": "Sans viande", "base": 4,
-          "ingredients": ["600 g de haricots rouges en conserve", "4 carottes", "1 oignon", "2 poivrons rouges", "2 gousses d'ail", "50 cl de coulis de tomate", "1 c. à café de poudre de chili", "Coriandre fraîche", "Huile d'olive"],
-          "etapes": ["Égoutter les haricots, émincer l'oignon, hacher l'ail, couper les poivrons en lanières et les carottes en bâtonnets.", "Mode Dorer avec un filet d'huile : faire revenir l'oignon 4 à 5 min.", "Ajouter carottes, poivrons, ail et haricots, puis le coulis et le chili, mélanger.", "8 min sous pression.", "Servir avec la coriandre et du riz blanc."],
-          "notes": ["Poudre de chili : réduire ou supprimer pour un enfant (adaptation). Riz non chiffré par la page."],
-          "source": { "titre": "Chili végétarien facile et rapide au Cookeo (750g)", "url": "https://www.750g.com/chili-vegetarien-facile-et-rapide-au-cookeo-r205092.htm", "base": "source : 4 personnes" } },
-        { "id": "2026-50-n06", "type": "Plat", "titre": "Soupe de lentilles et carottes", "appareil": "Thermomix", "duree": "55 min (cuisson 40 min)", "categorie": "Sans viande", "base": 6,
-          "ingredients": ["200 g de lentilles", "150 g de carottes", "1 l d'eau", "100 g de crème", "2 échalotes", "5 cl d'huile", "1 cube de bouillon", "Sel"],
-          "etapes": ["Échalotes dans le bol : 5 s / vitesse 5, racler.", "Ajouter les carottes en rondelles : 15 s / vitesse 5.", "Ajouter les lentilles rincées, le cube, l'huile, l'eau et le sel : 40 min / 100 °C / vitesse 1.", "Ajouter la crème : 1 min / vitesse 10.", "Servir chaud."],
-          "notes": ["La page écrit « 5 minutes/vitesse 5 » pour les échalotes, sans doute 5 secondes : 5 s retenu (à vérifier)."],
-          "source": { "titre": "Soupe de lentilles au thermomix (750g)", "url": "https://www.750g.com/soupe-de-lentilles-au-thermomix-r93627.htm", "base": "source : 6 personnes" } },
-        { "id": "2026-50-n07", "type": "Plat", "titre": "Endives au jambon béchamel", "appareil": "Air fryer", "duree": "35 min (air fryer 20 min)", "categorie": "Porc (jambon)", "base": 4,
-          "ingredients": ["4 endives", "4 tranches de jambon", "120 g d'emmental râpé", "40 cl de lait", "20 g de beurre", "20 g de farine", "1 pincée de noix de muscade", "Sel, poivre"],
-          "etapes": ["Retirer le pied des endives, les cuire 10 min à la vapeur.", "À la casserole : fondre le beurre, ajouter la farine, puis le lait en fouettant ; saler, poivrer, muscade, laisser épaissir.", "Rouler chaque endive dans une tranche de jambon, les ranger dans un plat qui tient dans le panier.", "Napper de béchamel, parsemer d'emmental.", "Air fryer 200 °C, 20 min."],
-          "source": { "titre": "Endives au jambon au Air Fryer (750g)", "url": "https://www.750g.com/endives-au-jambon-au-air-fryer-r209307.htm", "base": "source : 4 personnes" } },
-        { "id": "2026-50-n08", "type": "Plat", "titre": "Pilons de poulet au paprika", "appareil": "Air fryer", "duree": "25 min (air fryer 20 min)", "categorie": "Poulet", "base": 4,
-          "ingredients": ["8 pilons de poulet", "2 c. à soupe d'huile d'olive", "Un peu d'ail en poudre", "1 c. à café de paprika", "Sel, poivre"],
-          "etapes": ["Mélanger huile, ail en poudre, paprika, sel et poivre.", "En badigeonner les pilons.", "Les mettre dans le panier, programme Roast : 180 °C, 20 min.", "Servir avec une purée, des légumes ou des frites."],
-          "notes": ["Ail en poudre : ⅕ c. à café pour 4 sur la page."],
-          "source": { "titre": "Pilons de poulet au Air Fryer (750g)", "url": "https://www.750g.com/pilons-de-poulet-au-air-fryer-r209306.htm", "base": "source : 4 personnes" } },
-        { "id": "2026-50-n09", "type": "Plat", "titre": "Pavés de saumon à la ciboulette", "appareil": "Air fryer", "duree": "15 min (air fryer 10 min)", "categorie": "Poisson (saumon)", "base": 4,
-          "ingredients": ["4 pavés de saumon avec la peau", "1 c. à soupe d'huile d'olive", "Sel, poivre", "1 c. à soupe de ciboulette ciselée (facultatif)"],
-          "etapes": ["Poser les pavés dans le panier, peau dessous.", "Badigeonner d'huile, saler, poivrer.", "Air fryer 200 °C, 10 min.", "Sortir à la spatule, poivrer, parsemer de ciboulette."],
-          "notes": ["Accompagnement non prévu par la page (riz ou légumes au choix). Vérifier les arêtes pour un enfant."],
-          "source": { "titre": "Pavés de saumon au Air Fryer (750g)", "url": "https://www.750g.com/paves-de-saumon-au-air-fryer-r209272.htm", "base": "source : 4 pavés" } },
-        { "id": "2026-50-n10", "type": "Plat", "titre": "Quiche sans pâte aux lardons", "appareil": "Air fryer", "duree": "35 min (air fryer 12 + 20 min)", "categorie": "Porc (lardons)", "base": 2,
-          "ingredients": ["3 œufs", "60 g de farine", "25 cl de lait", "70 g de gruyère râpé", "100 g de lardons fumés", "Poivre"],
-          "etapes": ["Dorer les lardons dans le panier : 180 °C, 12 min. Égoutter, nettoyer le panier.", "Mélanger farine, œufs, lait, poivre et gruyère.", "Moule rond (qui tient dans le panier) garni de papier cuisson, lardons au fond, verser l'appareil.", "Air fryer 180 °C, environ 20 min, jusqu'à ce que le dessus soit doré.", "Laisser tiédir avant de démouler. Servir avec une salade."],
-          "notes": ["Recette pour 2 : au-delà, cuire en plusieurs moules ou fournées (temps non vérifié pour un moule plus grand)."],
-          "source": { "titre": "Quiche sans pâte au Air Fryer (750g)", "url": "https://www.750g.com/quiche-sans-pate-au-air-fryer-r209504.htm", "base": "source : 2 personnes" } },
-        { "id": "2026-50-n11", "type": "Plat", "titre": "Gratin de pâtes au poulet et à la crème", "appareil": "Four", "duree": "35 min (four 10 min)", "categorie": "Poulet", "base": 4,
-          "ingredients": ["4 escalopes de poulet", "250 g de pâtes", "1 pot de crème fraîche", "125 g de gruyère râpé", "Un peu de beurre"],
-          "etapes": ["Cuire les pâtes.", "À la poêle : faire revenir le poulet en petits morceaux dans un peu de beurre, ajouter la crème et laisser réduire.", "Mélanger avec les pâtes, verser dans un plat, couvrir de gruyère.", "Gratiner au four une dizaine de minutes."],
-          "notes": ["La page met 1 boîte de champignons : retirée. Température du four non indiquée par la page (gril ou 200 °C, à vérifier). Taille du pot de crème non précisée."],
-          "source": { "titre": "Gratin de pâtes au poulet (750g)", "url": "https://www.750g.com/gratin-de-pates-au-poulet-r8943.htm", "base": "source : 4 personnes" } },
-        { "id": "2026-50-n12", "type": "Plat", "titre": "Gratin de brocolis aux lardons", "appareil": "Four", "duree": "40 min (four 20 min)", "categorie": "Porc (lardons)", "base": 4,
-          "ingredients": ["1 kg de brocoli", "50 cl de lait", "20 cl de crème fraîche", "120 g de gruyère râpé", "100 g de lardons", "1 œuf", "30 g de beurre", "30 g de farine", "1 pincée de noix de muscade"],
-          "etapes": ["Cuire les bouquets de brocoli 10 min à l'eau bouillante salée, égoutter.", "Dorer les lardons à la poêle, égoutter.", "Béchamel à la casserole : beurre, farine, lait hors du feu, puis épaissir sur le feu.", "Hors du feu : crème, œuf, muscade, lardons et 100 g de gruyère.", "Plat beurré : brocoli, sauce, reste du gruyère.", "Four 180 °C environ 20 min, puis quelques minutes sous le gril."],
-          "source": { "titre": "Gratin de brocolis aux lardons (750g)", "url": "https://www.750g.com/gratin-de-brocolis-aux-lardons-r4113.htm", "base": "source : 4 personnes" } },
-        { "id": "2026-50-n13", "type": "Plat", "titre": "Gratin de butternut au comté", "appareil": "Four", "duree": "40 min (four 20 min)", "categorie": "Sans viande", "base": 4,
-          "ingredients": ["1 courge butternut", "50 cl de lait", "20 cl de crème liquide entière", "30 g de beurre", "1 œuf", "200 g de comté râpé", "30 g de farine", "1 pincée de noix de muscade", "Sel, poivre"],
-          "etapes": ["Éplucher la butternut, retirer les graines, couper en petits dés, cuire à la vapeur.", "Béchamel à la casserole : beurre, farine, lait.", "Hors du feu : crème, œuf, muscade et 100 g de comté.", "Plat beurré : butternut, sauce, reste du comté.", "Four 180 °C, 20 min."],
-          "notes": ["Durée de cuisson vapeur non indiquée par la page (jusqu'à ce que les dés soient tendres)."],
-          "source": { "titre": "Gratin de butternut au comté (750g)", "url": "https://www.750g.com/gratin-de-butternut-au-comte-r205922.htm", "base": "source : 4 personnes" } },
-        { "id": "2026-50-n14", "type": "Plat", "titre": "Gratin de ravioles du Dauphiné au comté", "appareil": "Four", "duree": "30 min (four 20 à 25 min)", "categorie": "Sans viande", "base": 4,
-          "ingredients": [{ "t": "480 g de ravioles du Dauphiné", "r": "Crèmerie et œufs" }, "60 cl de crème liquide entière", "140 g de comté râpé", "10 g de beurre", "4 pincées de noix de muscade", "Poivre", "Persil haché"],
-          "etapes": ["Four à 200 °C. Beurrer un plat (20 × 26 cm), séparer les plaques de ravioles.", "Un peu de crème au fond, puis couches de ravioles, crème, comté, poivre et muscade.", "Finir par du comté et du poivre.", "Four 20 à 25 min, jusqu'à ce que le dessus soit doré. Persil au moment de servir."],
-          "notes": ["Plat riche : prévoir une salade verte à côté (ajout)."],
-          "source": { "titre": "Gratin de ravioles du Dauphiné au comté (750g)", "url": "https://www.750g.com/gratin-de-ravioles-du-dauphine-au-comte-r208023.htm", "base": "source : 4 personnes" } },
-        { "id": "2026-50-n15", "type": "Sucré-salé", "titre": "Cuisses de poulet au miel et sésame, riz basmati", "appareil": "Four", "duree": "38 min (four 20 + 8 min)", "categorie": "Poulet", "base": 4,
-          "ingredients": ["8 hauts de cuisses de poulet", { "t": "2 c. à soupe de miel", "r": "Épicerie sucrée" }, "2 c. à soupe de sauce soja", "20 g de graines de sésame", "2 c. à soupe d'huile de sésame", "2 oignons nouveaux", "300 g de riz basmati", "Huile d'olive, sel, poivre"],
-          "etapes": ["Marinade : mélanger miel, sauce soja et huile de sésame.", "Four à 180 °C. Poulet dans un plat, un filet d'huile d'olive, sel, poivre.", "Cuire 20 min en retournant à mi-cuisson ; pendant ce temps, cuire le riz à la casserole.", "Verser la marinade sur le poulet, mélanger, encore environ 8 min.", "Parsemer de sésame et d'oignons nouveaux ciselés, servir avec le riz."],
-          "source": { "titre": "Cuisses de poulet au miel et sésame (750g)", "url": "https://www.750g.com/cuisses-de-poulet-au-miel-et-sesame-r206840.htm", "base": "source : 4 personnes" } },
-        { "id": "2026-50-n16", "type": "Sucré-salé", "titre": "Porc au caramel (miel et soja)", "appareil": "Cookéo", "duree": "28 min + 10 min de marinade (sous pression 13 min)", "categorie": "Porc", "base": 4,
-          "ingredients": ["700 g d'échine de porc en cubes", "6 c. à soupe de sauce soja", "4 c. à soupe de nuoc-mâm", { "t": "2 c. à soupe de miel", "r": "Épicerie sucrée" }, "2 gousses d'ail", "2 c. à café de gingembre frais", "1 oignon rouge", "2 c. à soupe d'huile de sésame", "14 cl d'eau", "10 g de fécule de maïs", "Riz thaï"],
-          "etapes": ["Hacher l'ail et le gingembre, émincer l'oignon.", "Mariner le porc au moins 10 min avec le miel, la sauce soja et le nuoc-mâm.", "Tout mettre dans la cuve sauf la fécule, quelques minutes en mode Dorer.", "13 min sous pression.", "Ajouter la fécule délayée dans un peu d'eau, remuer en maintien au chaud jusqu'à ce que la sauce nappe.", "Servir avec du riz thaï cuit à part."],
-          "notes": ["Quantité de riz non indiquée par la page."],
-          "source": { "titre": "Porc au caramel au Cookeo (750g)", "url": "https://www.750g.com/porc-au-caramel-au-cookeo-r209808.htm", "base": "source : 4 personnes" } },
-        { "id": "2026-50-n17", "type": "Dessert", "titre": "Crèmes aux œufs vanillées", "appareil": "Air fryer", "duree": "25 min + refroidissement (air fryer 20 min)", "categorie": "Dessert", "base": 5,
-          "ingredients": ["30 cl de lait", "20 cl de crème liquide", "3 œufs", "60 g de sucre en poudre", "2 sachets de sucre vanillé"],
-          "etapes": ["Chauffer le lait et la crème.", "Ajouter les sucres en fouettant, laisser refroidir.", "Verser peu à peu les œufs battus en fouettant.", "Remplir des ramequins en laissant 1 cm de bord.", "Air fryer 170 °C, 20 min ; prolonger un peu si le centre tremble encore.", "Laisser refroidir, servir tiède ou froid."],
-          "source": { "titre": "Crème aux œufs au Air Fryer (750g)", "url": "https://www.750g.com/creme-aux-oeufs-au-air-fryer-r209330.htm", "base": "source : 5 ramequins" } },
-        { "id": "2026-50-n18", "type": "Dessert", "titre": "Crumble aux pommes de grand-mère", "appareil": "Four", "duree": "Environ 40 min (four 30 min)", "categorie": "Dessert", "base": 8,
-          "ingredients": ["6 grosses pommes", "50 g de sucre", "120 g de beurre", "250 g de farine"],
-          "etapes": ["Éplucher les pommes, les couper en dés et les faire fondre à la casserole avec un peu de beurre, d'eau et de sucre.", "Mélanger le beurre fondu, la farine et le sucre du bout des doigts jusqu'à obtenir une pâte sableuse.", "Plat beurré : pommes, puis la pâte par-dessus.", "Four 210 °C, environ 30 min. Servir tiède."],
-          "notes": ["Le beurre, l'eau et le sucre des pommes ne sont pas chiffrés par la page : prévoir un peu plus de beurre et de sucre."],
-          "source": { "titre": "Crumble aux pommes de grand-mère (750g)", "url": "https://www.750g.com/crumble-aux-pommes-r44240.htm", "base": "source : 8 personnes" } }
+        {
+          "id": "2026-50-n01",
+          "type": "Plat",
+          "titre": "Paupiettes de porc à la moutarde",
+          "appareil": "Cookéo",
+          "duree": "27 min (sous pression 10 min)",
+          "categorie": "Porc",
+          "base": 4,
+          "ingredients": [
+            "4 paupiettes de porc",
+            "2 c. à soupe de moutarde",
+            "10 cl de crème",
+            "10 cl de fond de veau",
+            "1 oignon",
+            "1 noisette de beurre",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Émincer l'oignon.",
+            "Mode Dorer avec le beurre : faire revenir l'oignon 2 min.",
+            "Ajouter les paupiettes, les colorer 5 min de tous les côtés, puis les sortir.",
+            "Délayer la moutarde dans la crème, verser dans la cuve avec le fond de veau, saler légèrement, poivrer.",
+            "Remettre les paupiettes, cuire 10 min sous pression.",
+            "Servir avec une purée."
+          ],
+          "notes": [
+            "La page suggère d'ajouter des champignons : non retenu."
+          ],
+          "source": {
+            "titre": "Paupiettes de porc au Cookeo (750g)",
+            "url": "https://www.750g.com/paupiettes-de-porc-au-cookeo-r208819.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-n02",
+          "type": "Plat",
+          "titre": "Marmite espagnole (poulet, chorizo, riz)",
+          "appareil": "Cookéo",
+          "duree": "20 min (sous pression 6 min)",
+          "categorie": "Poulet et chorizo",
+          "base": 4,
+          "ingredients": [
+            "200 g de riz",
+            "500 g de filets de poulet",
+            "150 g de lardons",
+            {
+              "t": "0,5 chorizo",
+              "e": false
+            },
+            "1 poivron rouge",
+            "50 g de petits pois (facultatif)",
+            "1 gousse d'ail",
+            "2 oignons",
+            "1 c. à café de cumin",
+            "1 c. à café de paprika fumé",
+            "60 cl de bouillon de volaille",
+            "Huile d'olive, sel, poivre"
+          ],
+          "etapes": [
+            "Hacher oignons et ail, couper le chorizo en rondelles, le poivron en lamelles, le poulet en cubes.",
+            "Mode Dorer avec l'huile : dorer poulet, lardons et oignon 2 min.",
+            "Ajouter l'ail et le poivron, 2 min.",
+            "Ajouter le riz, mélanger, puis le chorizo, les petits pois, le cumin, le paprika, sel et poivre.",
+            "Verser le bouillon, fermer : 6 min sous pression.",
+            "Rectifier l'assaisonnement et servir."
+          ],
+          "notes": [
+            "Paprika fumé et chorizo : choisir un chorizo doux pour un enfant."
+          ],
+          "source": {
+            "titre": "Marmite espagnole au Cookeo (750g)",
+            "url": "https://www.750g.com/marmite-espagnole-au-cookeo-r208870.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-n03",
+          "type": "Plat",
+          "titre": "Sauté de porc moutarde et crème",
+          "appareil": "Cookéo",
+          "duree": "30 min (sous pression 10 min)",
+          "categorie": "Porc",
+          "base": 4,
+          "ingredients": [
+            "800 g de sauté de porc",
+            "20 cl de crème fraîche",
+            "2 c. à soupe de moutarde",
+            "25 cl de bouillon de légumes",
+            "15 cl de vin blanc",
+            "2 c. à soupe de farine",
+            "1 gousse d'ail",
+            "2 oignons",
+            "2 c. à soupe d'huile d'olive",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Émincer les oignons, hacher l'ail.",
+            "Mode Dorer avec l'huile : dorer le porc et les oignons 5 min.",
+            "Ajouter la farine, mélanger, encore 5 min.",
+            "Ajouter le vin, l'ail et le bouillon : 10 min sous pression.",
+            "Mélanger la moutarde et la crème, les ajouter en fin de cuisson, puis 15 min en maintien au chaud.",
+            "Servir avec du riz."
+          ],
+          "notes": [
+            "La page met 150 g de champignons de Paris : retirés. Le vin cuit sous pression ; le remplacer par du bouillon si vous préférez (adaptation non testée)."
+          ],
+          "source": {
+            "titre": "Sauté de porc au Cookeo (750g)",
+            "url": "https://www.750g.com/saute-de-porc-au-cookeo-r208874.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-n04",
+          "type": "Plat",
+          "titre": "Risotto au chorizo et parmesan",
+          "appareil": "Cookéo",
+          "duree": "18 min (sous pression 6 min)",
+          "categorie": "Chorizo",
+          "base": 4,
+          "ingredients": [
+            "250 g de riz arborio",
+            {
+              "t": "0,5 chorizo",
+              "e": false
+            },
+            "1 échalote",
+            "15 cl de vin blanc",
+            "50 cl de bouillon de légumes",
+            "20 g de beurre",
+            "80 g de parmesan râpé",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Couper le chorizo en petits dés, hacher l'échalote.",
+            "Mode Dorer : fondre le beurre, rissoler l'échalote 1 min.",
+            "Ajouter le riz, rissoler 1 min.",
+            "Ajouter le vin, le bouillon, sel, poivre et le chorizo.",
+            "Fermer : 6 min sous pression.",
+            "Ajouter le parmesan, mélanger et servir."
+          ],
+          "notes": [
+            "La liste dit échalote, l'étape dit oignon : l'un ou l'autre."
+          ],
+          "source": {
+            "titre": "Risotto au chorizo avec le Cookeo (750g)",
+            "url": "https://www.750g.com/risotto-au-chorizo-avec-le-cookeo-r208823.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-n05",
+          "type": "Plat",
+          "titre": "Chili végétarien aux haricots rouges",
+          "appareil": "Cookéo",
+          "duree": "28 min (sous pression 8 min)",
+          "categorie": "Sans viande",
+          "base": 4,
+          "ingredients": [
+            "600 g de haricots rouges en conserve",
+            "4 carottes",
+            "1 oignon",
+            "2 poivrons rouges",
+            "2 gousses d'ail",
+            "50 cl de coulis de tomate",
+            "1 c. à café de poudre de chili",
+            "Coriandre fraîche",
+            "Huile d'olive"
+          ],
+          "etapes": [
+            "Égoutter les haricots, émincer l'oignon, hacher l'ail, couper les poivrons en lanières et les carottes en bâtonnets.",
+            "Mode Dorer avec un filet d'huile : faire revenir l'oignon 4 à 5 min.",
+            "Ajouter carottes, poivrons, ail et haricots, puis le coulis et le chili, mélanger.",
+            "8 min sous pression.",
+            "Servir avec la coriandre et du riz blanc."
+          ],
+          "notes": [
+            "Poudre de chili : réduire ou supprimer pour un enfant (adaptation). Riz non chiffré par la page."
+          ],
+          "source": {
+            "titre": "Chili végétarien facile et rapide au Cookeo (750g)",
+            "url": "https://www.750g.com/chili-vegetarien-facile-et-rapide-au-cookeo-r205092.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-n06",
+          "type": "Plat",
+          "titre": "Soupe de lentilles et carottes",
+          "appareil": "Thermomix",
+          "duree": "55 min (cuisson 40 min)",
+          "categorie": "Sans viande",
+          "base": 6,
+          "ingredients": [
+            "200 g de lentilles",
+            "150 g de carottes",
+            "1 l d'eau",
+            "100 g de crème",
+            "2 échalotes",
+            "5 cl d'huile",
+            "1 cube de bouillon",
+            "Sel"
+          ],
+          "etapes": [
+            "Échalotes dans le bol : 5 s / vitesse 5, racler.",
+            "Ajouter les carottes en rondelles : 15 s / vitesse 5.",
+            "Ajouter les lentilles rincées, le cube, l'huile, l'eau et le sel : 40 min / 100 °C / vitesse 1.",
+            "Ajouter la crème : 1 min / vitesse 10.",
+            "Servir chaud."
+          ],
+          "notes": [
+            "La page écrit « 5 minutes/vitesse 5 » pour les échalotes, sans doute 5 secondes : 5 s retenu (à vérifier)."
+          ],
+          "source": {
+            "titre": "Soupe de lentilles au thermomix (750g)",
+            "url": "https://www.750g.com/soupe-de-lentilles-au-thermomix-r93627.htm",
+            "base": "source : 6 personnes"
+          }
+        },
+        {
+          "id": "2026-50-n07",
+          "type": "Plat",
+          "titre": "Endives au jambon béchamel",
+          "appareil": "Air fryer",
+          "duree": "35 min (air fryer 20 min)",
+          "categorie": "Porc (jambon)",
+          "base": 4,
+          "ingredients": [
+            "4 endives",
+            "4 tranches de jambon",
+            "120 g d'emmental râpé",
+            "40 cl de lait",
+            "20 g de beurre",
+            "20 g de farine",
+            "1 pincée de noix de muscade",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Retirer le pied des endives, les cuire 10 min à la vapeur.",
+            "À la casserole : fondre le beurre, ajouter la farine, puis le lait en fouettant ; saler, poivrer, muscade, laisser épaissir.",
+            "Rouler chaque endive dans une tranche de jambon, les ranger dans un plat qui tient dans le panier.",
+            "Napper de béchamel, parsemer d'emmental.",
+            "Air fryer 200 °C, 20 min."
+          ],
+          "source": {
+            "titre": "Endives au jambon au Air Fryer (750g)",
+            "url": "https://www.750g.com/endives-au-jambon-au-air-fryer-r209307.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-n08",
+          "type": "Plat",
+          "titre": "Pilons de poulet au paprika",
+          "appareil": "Air fryer",
+          "duree": "25 min (air fryer 20 min)",
+          "categorie": "Poulet",
+          "base": 4,
+          "ingredients": [
+            "8 pilons de poulet",
+            "2 c. à soupe d'huile d'olive",
+            "Un peu d'ail en poudre",
+            "1 c. à café de paprika",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Mélanger huile, ail en poudre, paprika, sel et poivre.",
+            "En badigeonner les pilons.",
+            "Les mettre dans le panier, programme Roast : 180 °C, 20 min.",
+            "Servir avec une purée, des légumes ou des frites."
+          ],
+          "notes": [
+            "Ail en poudre : ⅕ c. à café pour 4 sur la page."
+          ],
+          "source": {
+            "titre": "Pilons de poulet au Air Fryer (750g)",
+            "url": "https://www.750g.com/pilons-de-poulet-au-air-fryer-r209306.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-n09",
+          "type": "Plat",
+          "titre": "Pavés de saumon à la ciboulette",
+          "appareil": "Air fryer",
+          "duree": "15 min (air fryer 10 min)",
+          "categorie": "Poisson (saumon)",
+          "base": 4,
+          "ingredients": [
+            "4 pavés de saumon avec la peau",
+            "1 c. à soupe d'huile d'olive",
+            "Sel, poivre",
+            "1 c. à soupe de ciboulette ciselée (facultatif)"
+          ],
+          "etapes": [
+            "Poser les pavés dans le panier, peau dessous.",
+            "Badigeonner d'huile, saler, poivrer.",
+            "Air fryer 200 °C, 10 min.",
+            "Sortir à la spatule, poivrer, parsemer de ciboulette."
+          ],
+          "notes": [
+            "Accompagnement non prévu par la page (riz ou légumes au choix). Vérifier les arêtes pour un enfant."
+          ],
+          "source": {
+            "titre": "Pavés de saumon au Air Fryer (750g)",
+            "url": "https://www.750g.com/paves-de-saumon-au-air-fryer-r209272.htm",
+            "base": "source : 4 pavés"
+          }
+        },
+        {
+          "id": "2026-50-n10",
+          "type": "Plat",
+          "titre": "Quiche sans pâte aux lardons",
+          "appareil": "Air fryer",
+          "duree": "35 min (air fryer 12 + 20 min)",
+          "categorie": "Porc (lardons)",
+          "base": 2,
+          "ingredients": [
+            "3 œufs",
+            "60 g de farine",
+            "25 cl de lait",
+            "70 g de gruyère râpé",
+            "100 g de lardons fumés",
+            "Poivre"
+          ],
+          "etapes": [
+            "Dorer les lardons dans le panier : 180 °C, 12 min. Égoutter, nettoyer le panier.",
+            "Mélanger farine, œufs, lait, poivre et gruyère.",
+            "Moule rond (qui tient dans le panier) garni de papier cuisson, lardons au fond, verser l'appareil.",
+            "Air fryer 180 °C, environ 20 min, jusqu'à ce que le dessus soit doré.",
+            "Laisser tiédir avant de démouler. Servir avec une salade."
+          ],
+          "notes": [
+            "Recette pour 2 : au-delà, cuire en plusieurs moules ou fournées (temps non vérifié pour un moule plus grand)."
+          ],
+          "source": {
+            "titre": "Quiche sans pâte au Air Fryer (750g)",
+            "url": "https://www.750g.com/quiche-sans-pate-au-air-fryer-r209504.htm",
+            "base": "source : 2 personnes"
+          }
+        },
+        {
+          "id": "2026-50-n11",
+          "type": "Plat",
+          "titre": "Gratin de pâtes au poulet et à la crème",
+          "appareil": "Four",
+          "duree": "35 min (four 10 min)",
+          "categorie": "Poulet",
+          "base": 4,
+          "ingredients": [
+            "4 escalopes de poulet",
+            "250 g de pâtes",
+            "1 pot de crème fraîche",
+            "125 g de gruyère râpé",
+            "Un peu de beurre"
+          ],
+          "etapes": [
+            "Cuire les pâtes.",
+            "À la poêle : faire revenir le poulet en petits morceaux dans un peu de beurre, ajouter la crème et laisser réduire.",
+            "Mélanger avec les pâtes, verser dans un plat, couvrir de gruyère.",
+            "Gratiner au four une dizaine de minutes."
+          ],
+          "notes": [
+            "La page met 1 boîte de champignons : retirée. Température du four non indiquée par la page (gril ou 200 °C, à vérifier). Taille du pot de crème non précisée."
+          ],
+          "source": {
+            "titre": "Gratin de pâtes au poulet (750g)",
+            "url": "https://www.750g.com/gratin-de-pates-au-poulet-r8943.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-n12",
+          "type": "Plat",
+          "titre": "Gratin de brocolis aux lardons",
+          "appareil": "Four",
+          "duree": "40 min (four 20 min)",
+          "categorie": "Porc (lardons)",
+          "base": 4,
+          "ingredients": [
+            "1 kg de brocoli",
+            "50 cl de lait",
+            "20 cl de crème fraîche",
+            "120 g de gruyère râpé",
+            "100 g de lardons",
+            "1 œuf",
+            "30 g de beurre",
+            "30 g de farine",
+            "1 pincée de noix de muscade"
+          ],
+          "etapes": [
+            "Cuire les bouquets de brocoli 10 min à l'eau bouillante salée, égoutter.",
+            "Dorer les lardons à la poêle, égoutter.",
+            "Béchamel à la casserole : beurre, farine, lait hors du feu, puis épaissir sur le feu.",
+            "Hors du feu : crème, œuf, muscade, lardons et 100 g de gruyère.",
+            "Plat beurré : brocoli, sauce, reste du gruyère.",
+            "Four 180 °C environ 20 min, puis quelques minutes sous le gril."
+          ],
+          "source": {
+            "titre": "Gratin de brocolis aux lardons (750g)",
+            "url": "https://www.750g.com/gratin-de-brocolis-aux-lardons-r4113.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-n13",
+          "type": "Plat",
+          "titre": "Gratin de butternut au comté",
+          "appareil": "Four",
+          "duree": "40 min (four 20 min)",
+          "categorie": "Sans viande",
+          "base": 4,
+          "ingredients": [
+            "1 courge butternut",
+            "50 cl de lait",
+            "20 cl de crème liquide entière",
+            "30 g de beurre",
+            "1 œuf",
+            "200 g de comté râpé",
+            "30 g de farine",
+            "1 pincée de noix de muscade",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Éplucher la butternut, retirer les graines, couper en petits dés, cuire à la vapeur.",
+            "Béchamel à la casserole : beurre, farine, lait.",
+            "Hors du feu : crème, œuf, muscade et 100 g de comté.",
+            "Plat beurré : butternut, sauce, reste du comté.",
+            "Four 180 °C, 20 min."
+          ],
+          "notes": [
+            "Durée de cuisson vapeur non indiquée par la page (jusqu'à ce que les dés soient tendres)."
+          ],
+          "source": {
+            "titre": "Gratin de butternut au comté (750g)",
+            "url": "https://www.750g.com/gratin-de-butternut-au-comte-r205922.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-n14",
+          "type": "Plat",
+          "titre": "Gratin de ravioles du Dauphiné au comté",
+          "appareil": "Four",
+          "duree": "30 min (four 20 à 25 min)",
+          "categorie": "Sans viande",
+          "base": 4,
+          "ingredients": [
+            {
+              "t": "480 g de ravioles du Dauphiné",
+              "r": "Crèmerie et œufs"
+            },
+            "60 cl de crème liquide entière",
+            "140 g de comté râpé",
+            "10 g de beurre",
+            "4 pincées de noix de muscade",
+            "Poivre",
+            "Persil haché"
+          ],
+          "etapes": [
+            "Four à 200 °C. Beurrer un plat (20 × 26 cm), séparer les plaques de ravioles.",
+            "Un peu de crème au fond, puis couches de ravioles, crème, comté, poivre et muscade.",
+            "Finir par du comté et du poivre.",
+            "Four 20 à 25 min, jusqu'à ce que le dessus soit doré. Persil au moment de servir."
+          ],
+          "notes": [
+            "Plat riche : prévoir une salade verte à côté (ajout)."
+          ],
+          "source": {
+            "titre": "Gratin de ravioles du Dauphiné au comté (750g)",
+            "url": "https://www.750g.com/gratin-de-ravioles-du-dauphine-au-comte-r208023.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-n15",
+          "type": "Sucré-salé",
+          "titre": "Cuisses de poulet au miel et sésame, riz basmati",
+          "appareil": "Four",
+          "duree": "38 min (four 20 + 8 min)",
+          "categorie": "Poulet",
+          "base": 4,
+          "ingredients": [
+            "8 hauts de cuisses de poulet",
+            {
+              "t": "2 c. à soupe de miel",
+              "r": "Épicerie sucrée"
+            },
+            "2 c. à soupe de sauce soja",
+            "20 g de graines de sésame",
+            "2 c. à soupe d'huile de sésame",
+            "2 oignons nouveaux",
+            "300 g de riz basmati",
+            "Huile d'olive, sel, poivre"
+          ],
+          "etapes": [
+            "Marinade : mélanger miel, sauce soja et huile de sésame.",
+            "Four à 180 °C. Poulet dans un plat, un filet d'huile d'olive, sel, poivre.",
+            "Cuire 20 min en retournant à mi-cuisson ; pendant ce temps, cuire le riz à la casserole.",
+            "Verser la marinade sur le poulet, mélanger, encore environ 8 min.",
+            "Parsemer de sésame et d'oignons nouveaux ciselés, servir avec le riz."
+          ],
+          "source": {
+            "titre": "Cuisses de poulet au miel et sésame (750g)",
+            "url": "https://www.750g.com/cuisses-de-poulet-au-miel-et-sesame-r206840.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-n16",
+          "type": "Sucré-salé",
+          "titre": "Porc au caramel (miel et soja)",
+          "appareil": "Cookéo",
+          "duree": "28 min + 10 min de marinade (sous pression 13 min)",
+          "categorie": "Porc",
+          "base": 4,
+          "ingredients": [
+            "700 g d'échine de porc en cubes",
+            "6 c. à soupe de sauce soja",
+            "4 c. à soupe de nuoc-mâm",
+            {
+              "t": "2 c. à soupe de miel",
+              "r": "Épicerie sucrée"
+            },
+            "2 gousses d'ail",
+            "2 c. à café de gingembre frais",
+            "1 oignon rouge",
+            "2 c. à soupe d'huile de sésame",
+            "14 cl d'eau",
+            "10 g de fécule de maïs",
+            "Riz thaï"
+          ],
+          "etapes": [
+            "Hacher l'ail et le gingembre, émincer l'oignon.",
+            "Mariner le porc au moins 10 min avec le miel, la sauce soja et le nuoc-mâm.",
+            "Tout mettre dans la cuve sauf la fécule, quelques minutes en mode Dorer.",
+            "13 min sous pression.",
+            "Ajouter la fécule délayée dans un peu d'eau, remuer en maintien au chaud jusqu'à ce que la sauce nappe.",
+            "Servir avec du riz thaï cuit à part."
+          ],
+          "notes": [
+            "Quantité de riz non indiquée par la page."
+          ],
+          "source": {
+            "titre": "Porc au caramel au Cookeo (750g)",
+            "url": "https://www.750g.com/porc-au-caramel-au-cookeo-r209808.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-n17",
+          "type": "Dessert",
+          "titre": "Crèmes aux œufs vanillées",
+          "appareil": "Air fryer",
+          "duree": "25 min + refroidissement (air fryer 20 min)",
+          "categorie": "Dessert",
+          "base": 5,
+          "ingredients": [
+            "30 cl de lait",
+            "20 cl de crème liquide",
+            "3 œufs",
+            "60 g de sucre en poudre",
+            "2 sachets de sucre vanillé"
+          ],
+          "etapes": [
+            "Chauffer le lait et la crème.",
+            "Ajouter les sucres en fouettant, laisser refroidir.",
+            "Verser peu à peu les œufs battus en fouettant.",
+            "Remplir des ramequins en laissant 1 cm de bord.",
+            "Air fryer 170 °C, 20 min ; prolonger un peu si le centre tremble encore.",
+            "Laisser refroidir, servir tiède ou froid."
+          ],
+          "source": {
+            "titre": "Crème aux œufs au Air Fryer (750g)",
+            "url": "https://www.750g.com/creme-aux-oeufs-au-air-fryer-r209330.htm",
+            "base": "source : 5 ramequins"
+          }
+        },
+        {
+          "id": "2026-50-n18",
+          "type": "Dessert",
+          "titre": "Crumble aux pommes de grand-mère",
+          "appareil": "Four",
+          "duree": "Environ 40 min (four 30 min)",
+          "categorie": "Dessert",
+          "base": 8,
+          "ingredients": [
+            "6 grosses pommes",
+            "50 g de sucre",
+            "120 g de beurre",
+            "250 g de farine"
+          ],
+          "etapes": [
+            "Éplucher les pommes, les couper en dés et les faire fondre à la casserole avec un peu de beurre, d'eau et de sucre.",
+            "Mélanger le beurre fondu, la farine et le sucre du bout des doigts jusqu'à obtenir une pâte sableuse.",
+            "Plat beurré : pommes, puis la pâte par-dessus.",
+            "Four 210 °C, environ 30 min. Servir tiède."
+          ],
+          "notes": [
+            "Le beurre, l'eau et le sucre des pommes ne sont pas chiffrés par la page : prévoir un peu plus de beurre et de sucre."
+          ],
+          "source": {
+            "titre": "Crumble aux pommes de grand-mère (750g)",
+            "url": "https://www.750g.com/crumble-aux-pommes-r44240.htm",
+            "base": "source : 8 personnes"
+          }
+        }
       ]
     },
     "papymamie": {
       "nom": "Papy Mamie",
-      "intro": "15 plats de la cuisine traditionnelle, sans sucre ajouté et sans sucré-salé. Une recette = un seul appareil (Cookéo ou four) ou une cuisson simple à la casserole ou à la poêle. Les quantités sont celles de la recette d'origine ; choisissez le nombre de personnes, la liste se recalcule. Sources : 750g et Ptitchef, pages lues le 06/12/2026.",
+      "intro": "32 plats de cuisine traditionnelle, sans sucre ajouté et sans sucré-salé : poulet, poisson, steak, steak haché, foie de veau et beaucoup de légumes de saison. Au Cookéo, au four, à l'air fryer, au Thermomix, à la poêle ou à la casserole. Les quantités sont celles de la recette d'origine ; choisissez le nombre de personnes, la liste se recalcule. Sources : 750g et Ptitchef, pages lues le 06/12/2026.",
       "recettes": [
-        { "id": "2026-50-p01", "type": "Viande", "titre": "Bœuf bourguignon", "appareil": "Cookéo", "duree": "1 h 15 (sous pression 50 min)", "categorie": "Bœuf", "base": 6,
-          "ingredients": ["1 kg de collier de bœuf", "50 cl de vin rouge de Bourgogne", "125 g de lardons", "8 oignons grelots", "3 carottes", "400 g de champignons de Paris", { "t": "1 bouquet garni", "r": "Fruits et légumes" }, "Fond brun de veau en poudre", "1 c. à soupe de fécule de maïs", "Persil frais", "Huile de tournesol, sel, poivre"],
-          "etapes": ["Sortir la viande 1 h avant, la couper en cubes de 3 cm.", "Mode Dorer avec un filet d'huile : dorer les oignons grelots 10 min, puis ajouter viande et lardons.", "Ajouter les carottes en rondelles, les champignons en lamelles et le bouquet garni.", "Saupoudrer de fond de veau, verser le vin.", "50 min sous pression.", "Retirer le bouquet garni ; délayer la fécule dans un peu de sauce et faire épaissir en mode Dorer.", "Servir avec des pommes de terre vapeur."],
-          "notes": ["La page dit 8 à 20 oignons grelots. Quantité de fond de veau non indiquée."],
-          "source": { "titre": "Bœuf Bourguignon au Cookeo (750g)", "url": "https://www.750g.com/boeuf-bourguignon-au-cookeo-r205045.htm", "base": "source : 6 personnes" } },
-        { "id": "2026-50-p02", "type": "Viande", "titre": "Blanquette de veau à l'ancienne", "appareil": "Cookéo", "duree": "55 min (sous pression 20 min)", "categorie": "Veau", "base": 4,
-          "ingredients": ["800 g de veau pour blanquette", "1 oignon", "3 carottes", "250 g de champignons de Paris", { "t": "1 bouquet garni", "r": "Fruits et légumes" }, "40 cl de bouillon de légumes", "Un peu de vin blanc", "30 g de beurre", "30 g de farine", "1 jaune d'œuf", "2 c. à soupe de crème fraîche épaisse", "1 c. à soupe de jus de citron", "2 branches de persil", "Sel, poivre"],
-          "etapes": ["Couper la viande en morceaux, les carottes en rondelles, les champignons en quatre, l'oignon en lamelles.", "Mode Dorer avec le beurre : dorer le veau légèrement salé 5 min.", "Ajouter la farine, 1 min.", "Ajouter le vin, le bouillon, les légumes et le bouquet garni.", "20 min sous pression.", "Mélanger crème, citron et jaune d'œuf, l'incorporer, puis 10 min en maintien au chaud.", "Servir avec du persil et du riz."],
-          "notes": ["Quantité de vin blanc non indiquée par la page. Riz : accompagnement ajouté."],
-          "source": { "titre": "Blanquette de veau au Cookeo (750g)", "url": "https://www.750g.com/blanquette-de-veau-au-cookeo-r208813.htm", "base": "source : 4 personnes" } },
-        { "id": "2026-50-p03", "type": "Viande", "titre": "Pot-au-feu", "appareil": "Cookéo", "duree": "1 h (sous pression 35 min)", "categorie": "Bœuf", "base": 4,
-          "ingredients": ["1 kg de bœuf à pot-au-feu", "1 oignon", "2 blancs de poireau", "4 carottes", "4 navets", "4 pommes de terre", "1 branche de céleri", "2 clous de girofle", { "t": "1 bouquet garni", "r": "Fruits et légumes" }, "80 cl d'eau", "Huile d'olive, sel, poivre"],
-          "etapes": ["Couper la viande en gros cubes, piquer l'oignon des clous de girofle, couper les légumes en gros morceaux.", "Mode Dorer avec l'huile : faire revenir la viande 5 min.", "Ajouter les légumes, l'oignon et le bouquet garni.", "Couvrir d'eau, saler, poivrer.", "35 min sous pression, puis laisser reposer quelques minutes."],
-          "notes": ["Servir avec moutarde, cornichons et gros sel (ajout)."],
-          "source": { "titre": "Pot au feu au Cookeo (750g)", "url": "https://www.750g.com/pot-au-feu-au-cookeo-r208868.htm", "base": "source : 4 personnes" } },
-        { "id": "2026-50-p04", "type": "Viande", "titre": "Paupiettes de veau à la crème", "appareil": "Cookéo", "duree": "32 min (sous pression 10 min)", "categorie": "Veau", "base": 4,
-          "ingredients": ["4 paupiettes de veau", "10 cl de crème fraîche", "10 cl de fond de veau", "10 oignons grelots", { "t": "1 bouquet garni", "r": "Fruits et légumes" }, "1 noisette de beurre", "Sel, poivre"],
-          "etapes": ["Éplucher les oignons grelots.", "Mode Dorer avec le beurre : revenir les oignons 2 min.", "Colorer les paupiettes 5 min de tous les côtés, puis les sortir.", "Délayer le fond de veau dans la crème, verser dans la cuve, saler légèrement, poivrer.", "Remettre les paupiettes (et le bouquet garni), 10 min sous pression.", "Servir avec une purée."],
-          "notes": ["Le bouquet garni est dans la liste mais pas dans les étapes de la page : ajouté avec les paupiettes. La page suggère 5 cl de vin blanc en option."],
-          "source": { "titre": "Paupiettes de veau au Cookeo (750g)", "url": "https://www.750g.com/paupiettes-de-veau-au-cookeo-r208820.htm", "base": "source : 4 personnes" } },
-        { "id": "2026-50-p05", "type": "Viande", "titre": "Osso bucco à l'orange", "appareil": "Cookéo", "duree": "52 min (sous pression 35 min)", "categorie": "Veau", "base": 4,
-          "ingredients": ["1 kg de jarret de veau en osso bucco", "1 oignon", "3 gousses d'ail", "2 carottes", "3 tomates", "1 orange (pour le zeste)", "3 c. à soupe de concentré de tomates", "50 cl de vin blanc sec", "30 g de farine", "4 c. à soupe d'huile d'olive", "3 branches de persil plat", "Sel, poivre"],
-          "etapes": ["Hacher l'oignon et l'ail, couper les carottes en rondelles, concasser les tomates.", "Fariner légèrement la viande.", "Mode Dorer avec l'huile : dorer l'oignon 2 min, puis la viande 5 min des deux côtés.", "Ajouter carottes, ail, tomates, concentré, zeste d'orange et vin ; saler, poivrer.", "35 min sous pression.", "Parsemer de persil haché et servir."],
-          "notes": ["Seul le zeste de l'orange est utilisé (pas de sucre ajouté)."],
-          "source": { "titre": "Osso bucco au Cookeo (750g)", "url": "https://www.750g.com/osso-bucco-au-cookeo-r208855.htm", "base": "source : 4 personnes" } },
-        { "id": "2026-50-p06", "type": "Viande", "titre": "Saucisses aux lentilles", "appareil": "Cookéo", "duree": "35 min (sous pression 20 min)", "categorie": "Porc", "base": 4,
-          "ingredients": ["400 g de lentilles vertes", "4 saucisses", "125 g de lardons", "2 carottes", "1 oignon", "1 gousse d'ail", "1 feuille de laurier", "2 branches de persil", "1 l de bouillon de légumes", "Huile d'olive, sel, poivre"],
-          "etapes": ["Hacher l'oignon et l'ail, couper les carottes en petits dés.", "Mode Dorer avec l'huile : dorer oignon, saucisses et lardons 5 min.", "Ajouter carottes, ail, laurier et lentilles ; saler, poivrer.", "Verser le bouillon, 20 min sous pression.", "Servir parsemé de persil."],
-          "source": { "titre": "Saucisse aux lentilles au Cookeo (750g)", "url": "https://www.750g.com/saucisse-aux-lentilles-au-cookeo-r208875.htm", "base": "source : 4 personnes" } },
-        { "id": "2026-50-p07", "type": "Viande", "titre": "Poulet basquaise", "appareil": "Cookéo", "duree": "30 min (sous pression 13 min)", "categorie": "Poulet", "base": 4,
-          "ingredients": ["8 hauts de cuisses de poulet", "3 poivrons (rouge, vert, jaune)", "200 g de tomates concassées", "10 cl de vin blanc", "5 cl d'eau", "1 oignon", "2 gousses d'ail", "2 c. à soupe de farine", "Piment d'Espelette (¼ c. à café)", "Thym", "2 c. à soupe d'huile d'olive", "Sel, poivre"],
-          "etapes": ["Couper les poivrons en lamelles, émincer l'oignon, hacher l'ail.", "Fariner légèrement le poulet.", "Mode Dorer avec l'huile : colorer le poulet 2 min.", "Ajouter l'oignon, puis le vin, mélanger.", "Ajouter poivrons, tomates, thym, piment, ail et eau.", "13 min sous pression. Servir avec du riz ou une purée."],
-          "notes": ["Tomates et thym figurent dans la liste de la page mais pas dans ses étapes : ajoutés avec les poivrons. Piment d'Espelette : doux, peut être supprimé."],
-          "source": { "titre": "Poulet basquaise au Cookeo (750g)", "url": "https://www.750g.com/poulet-basquaise-au-cookeo-r208808.htm", "base": "source : 4 personnes" } },
-        { "id": "2026-50-p08", "type": "Viande", "titre": "Rôti de porc aux pommes de terre", "appareil": "Cookéo", "duree": "36 min (sous pression 16 min)", "categorie": "Porc", "base": 4,
-          "ingredients": ["700 g de rôti de porc", "4 pommes de terre", "15 cl de vin blanc sec", "5 cl de fond de veau", "1 oignon", "2 gousses d'ail", "1 branche de thym", "3 c. à soupe d'huile", "Sel, poivre"],
-          "etapes": ["Éplucher les pommes de terre, les couper en cubes ; émincer l'oignon, couper l'ail en deux.", "Mode Dorer avec l'huile : dorer le rôti, les pommes de terre, l'ail et l'oignon 5 min.", "Ajouter le vin, le fond, le thym, sel et poivre.", "16 min sous pression. Servir aussitôt."],
-          "notes": ["Cuisson courte pour un rôti : vérifier la cuisson à cœur (70 °C environ) avant de servir."],
-          "source": { "titre": "Rôti de porc et pommes de terre au Cookeo (750g)", "url": "https://www.750g.com/roti-de-porc-a-la-pomme-de-terre-au-cookeo-r208809.htm", "base": "source : 4 personnes" } },
-        { "id": "2026-50-p09", "type": "Viande", "titre": "Filet mignon sauce moutarde", "appareil": "Cookéo", "duree": "40 min (sous pression 15 min)", "categorie": "Porc", "base": 4,
-          "ingredients": ["800 g de filet mignon de porc", "4 échalotes", "2 tomates", "4 c. à soupe de moutarde", { "t": "1 bouquet garni", "r": "Fruits et légumes" }, "20 cl de bouillon de légumes", "1 c. à soupe de farine", "20 cl de crème fraîche épaisse", "20 g de beurre", "Sel, poivre"],
-          "etapes": ["Couper le filet en morceaux, les tomates en dés, hacher les échalotes.", "Mode Dorer : beurre et farine 1 min, puis échalotes et viande 2 min.", "Ajouter bouillon, bouquet garni et tomates ; saler, poivrer.", "15 min sous pression.", "Mélanger crème et moutarde, les verser dans la cuve, 10 min en maintien au chaud.", "Rectifier l'assaisonnement."],
-          "source": { "titre": "Filet mignon au Cookeo (750g)", "url": "https://www.750g.com/filet-mignon-au-cookeo-r208864.htm", "base": "source : 4 personnes" } },
-        { "id": "2026-50-p10", "type": "Poisson", "titre": "Truites au four, thym et citron", "appareil": "Four", "duree": "25 min (four 15 min)", "categorie": "Poisson (truite)", "base": 2,
-          "ingredients": [{ "t": "2 truites vidées", "r": "Boucherie et poissonnerie" }, "2 c. à soupe de thym", "10 c. à soupe d'huile d'olive", "1 citron", "Quelques feuilles de laurier", "Sel, poivre"],
-          "etapes": ["Mélanger thym, huile, sel et poivre.", "Mettre les truites dans un plat, glisser 1 à 2 c. à soupe du mélange à l'intérieur.", "Ajouter dedans des demi-tranches de citron et le laurier.", "Verser le reste de l'huile dessus.", "Four 200 °C, 15 min."],
-          "notes": ["La page compte 3 tranches de citron pour 2 truites. Attention aux arêtes."],
-          "source": { "titre": "Truite au four thym et huile d'olive (Ptitchef)", "url": "https://www.ptitchef.com/recettes/plat/truite-au-four-thym-et-huile-d-olive-fid-1570910", "base": "source : 2 personnes" } },
-        { "id": "2026-50-p11", "type": "Légumes, œufs et soupes", "titre": "Gratin dauphinois", "appareil": "Four", "duree": "1 h 15 (four 45 min)", "categorie": "Sans viande", "base": 6,
-          "ingredients": ["1 kg de pommes de terre à chair ferme", "2 gousses d'ail", "120 g de gruyère râpé", "30 cl de crème liquide", "25 g de beurre", "50 cl de lait", "Noix de muscade", { "t": "1 bouquet garni", "r": "Fruits et légumes" }, "Sel, poivre"],
-          "etapes": ["Peler les pommes de terre et les couper en fines tranches.", "À la cocotte : porter le lait à ébullition, ajouter beurre, bouquet garni et muscade, 10 min à feu très doux.", "Ajouter les pommes de terre et une demi-gousse d'ail hachée ; frotter le plat avec l'ail restant.", "Mettre les pommes de terre dans le plat, retirer le bouquet garni, ajouter la crème à la sauce et napper.", "Four 180 °C environ 35 min, ajouter le gruyère, encore au moins 10 min."],
-          "notes": ["Peut accompagner une viande ou se servir avec une salade."],
-          "source": { "titre": "Gratin dauphinois maison (750g)", "url": "https://www.750g.com/gratin-dauphinois-r17144.htm", "base": "source : 6 personnes" } },
-        { "id": "2026-50-p12", "type": "Légumes, œufs et soupes", "titre": "Quiche lorraine", "appareil": "Four", "duree": "1 h (four 45 min)", "categorie": "Porc (lardons)", "base": 8,
-          "ingredients": ["1 pâte feuilletée", "200 g de lardons", "3 œufs", "20 cl de crème fraîche épaisse entière", "15 cl de lait", "Noix de muscade", "Sel, poivre"],
-          "etapes": ["Garnir un moule de 28 cm avec la pâte.", "Griller les lardons à la poêle, les répartir sur la pâte.", "Mélanger crème, œufs, sel, poivre et muscade, puis le lait.", "Verser sur les lardons.", "Four 180 °C, 45 min."],
-          "notes": ["La page indique « 8 » sans préciser parts ou personnes : une quiche de 28 cm, environ 4 personnes en plat avec une salade (estimation)."],
-          "source": { "titre": "Quiche lorraine maison, la recette facile (Ptitchef)", "url": "https://www.ptitchef.com/recettes/plat/quiche-lorraine-la-recette-facile-fid-1565449", "base": "source : 8" } },
-        { "id": "2026-50-p13", "type": "Légumes, œufs et soupes", "titre": "Soupe au chou", "appareil": "Casserole", "duree": "45 min (cuisson 30 min)", "categorie": "Sans viande", "base": 4,
-          "ingredients": [{ "t": "0,5 chou vert", "e": false }, "1 oignon", "1 gousse d'ail", "2 carottes", "3 pommes de terre", "1 cube de bouillon", "Eau (pour couvrir)", "Huile d'olive, sel, poivre"],
-          "etapes": ["Dans une grande casserole, faire revenir l'oignon et l'ail émincés dans l'huile.", "Avant qu'ils colorent, ajouter les carottes et les pommes de terre en petits dés.", "Ajouter le chou en morceaux, couvrir d'eau, saler, poivrer, ajouter le cube.", "Porter à ébullition puis cuire 30 min à feu moyen."],
-          "notes": ["La page dit « 1/2 chou » sans préciser lequel : chou vert retenu (hypothèse)."],
-          "source": { "titre": "Soupe au chou simple (Ptitchef)", "url": "https://www.ptitchef.com/recettes/plat/soupe-au-chou-simple-fid-1567174", "base": "source : 4" } },
-        { "id": "2026-50-p14", "type": "Légumes, œufs et soupes", "titre": "Gratin de chou-fleur au comté", "appareil": "Four", "duree": "45 min (four 10 min)", "categorie": "Sans viande", "base": 4,
-          "ingredients": ["1 kg de chou-fleur", "20 cl de lait demi-écrémé", "20 cl de crème liquide entière", "150 g de comté", "50 g de beurre", "30 g de farine", "Vinaigre", "2 pincées de noix de muscade", "Sel, poivre"],
-          "etapes": ["Séparer le chou-fleur en bouquets, les laver à l'eau vinaigrée.", "Les cuire 20 min à l'eau bouillante salée.", "Béchamel à la casserole : beurre, farine, puis lait froid et crème, jusqu'à épaississement.", "Couper le comté en petits dés, en mettre la moitié dans la sauce.", "Plat : chou-fleur, sauce, reste du comté et une pincée de muscade.", "Four préchauffé thermostat 6-7 (180 à 210 °C), environ 10 min."],
-          "source": { "titre": "Gratin de chou-fleur (750g)", "url": "https://www.750g.com/gratin-de-chou-fleur-r14259.htm", "base": "source : 4 personnes" } },
-        { "id": "2026-50-p15", "type": "Légumes, œufs et soupes", "titre": "Épinards à la crème et œufs", "appareil": "Poêle", "duree": "20 min", "categorie": "Sans viande", "base": 3,
-          "ingredients": ["350 g de pousses d'épinards", "3 œufs", "80 g de crème fraîche", "45 g de beurre", "1 gousse d'ail", "Sel, poivre"],
-          "etapes": ["Dans une sauteuse, dorer l'ail haché dans le beurre, ajouter les épinards lavés et égouttés.", "Quand ils ont réduit, ajouter la crème, saler, poivrer.", "Quand la crème a épaissi, casser les œufs sur les épinards, couvrir et cuire quelques minutes.", "Servir dès que les blancs sont pris."],
-          "source": { "titre": "Épinards à la crème et œufs (Ptitchef)", "url": "https://www.ptitchef.com/recettes/plat/epinards-a-la-creme-et-oeufs-fid-1572448", "base": "source : 3" } }
+        {
+          "id": "2026-50-p01",
+          "type": "Viande",
+          "titre": "Bœuf bourguignon",
+          "appareil": "Cookéo",
+          "duree": "1 h 15 (sous pression 50 min)",
+          "categorie": "Bœuf",
+          "base": 6,
+          "ingredients": [
+            "1 kg de collier de bœuf",
+            "50 cl de vin rouge de Bourgogne",
+            "125 g de lardons",
+            "8 oignons grelots",
+            "3 carottes",
+            "400 g de champignons de Paris",
+            {
+              "t": "1 bouquet garni",
+              "r": "Fruits et légumes"
+            },
+            "Fond brun de veau en poudre",
+            "1 c. à soupe de fécule de maïs",
+            "Persil frais",
+            "Huile de tournesol, sel, poivre"
+          ],
+          "etapes": [
+            "Sortir la viande 1 h avant, la couper en cubes de 3 cm.",
+            "Mode Dorer avec un filet d'huile : dorer les oignons grelots 10 min, puis ajouter viande et lardons.",
+            "Ajouter les carottes en rondelles, les champignons en lamelles et le bouquet garni.",
+            "Saupoudrer de fond de veau, verser le vin.",
+            "50 min sous pression.",
+            "Retirer le bouquet garni ; délayer la fécule dans un peu de sauce et faire épaissir en mode Dorer.",
+            "Servir avec des pommes de terre vapeur."
+          ],
+          "notes": [
+            "La page dit 8 à 20 oignons grelots. Quantité de fond de veau non indiquée."
+          ],
+          "source": {
+            "titre": "Bœuf Bourguignon au Cookeo (750g)",
+            "url": "https://www.750g.com/boeuf-bourguignon-au-cookeo-r205045.htm",
+            "base": "source : 6 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p02",
+          "type": "Viande",
+          "titre": "Blanquette de veau à l'ancienne",
+          "appareil": "Cookéo",
+          "duree": "55 min (sous pression 20 min)",
+          "categorie": "Veau",
+          "base": 4,
+          "ingredients": [
+            "800 g de veau pour blanquette",
+            "1 oignon",
+            "3 carottes",
+            "250 g de champignons de Paris",
+            {
+              "t": "1 bouquet garni",
+              "r": "Fruits et légumes"
+            },
+            "40 cl de bouillon de légumes",
+            "Un peu de vin blanc",
+            "30 g de beurre",
+            "30 g de farine",
+            "1 jaune d'œuf",
+            "2 c. à soupe de crème fraîche épaisse",
+            "1 c. à soupe de jus de citron",
+            "2 branches de persil",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Couper la viande en morceaux, les carottes en rondelles, les champignons en quatre, l'oignon en lamelles.",
+            "Mode Dorer avec le beurre : dorer le veau légèrement salé 5 min.",
+            "Ajouter la farine, 1 min.",
+            "Ajouter le vin, le bouillon, les légumes et le bouquet garni.",
+            "20 min sous pression.",
+            "Mélanger crème, citron et jaune d'œuf, l'incorporer, puis 10 min en maintien au chaud.",
+            "Servir avec du persil et du riz."
+          ],
+          "notes": [
+            "Quantité de vin blanc non indiquée par la page. Riz : accompagnement ajouté."
+          ],
+          "source": {
+            "titre": "Blanquette de veau au Cookeo (750g)",
+            "url": "https://www.750g.com/blanquette-de-veau-au-cookeo-r208813.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p03",
+          "type": "Viande",
+          "titre": "Pot-au-feu",
+          "appareil": "Cookéo",
+          "duree": "1 h (sous pression 35 min)",
+          "categorie": "Bœuf",
+          "base": 4,
+          "ingredients": [
+            "1 kg de bœuf à pot-au-feu",
+            "1 oignon",
+            "2 blancs de poireau",
+            "4 carottes",
+            "4 navets",
+            "4 pommes de terre",
+            "1 branche de céleri",
+            "2 clous de girofle",
+            {
+              "t": "1 bouquet garni",
+              "r": "Fruits et légumes"
+            },
+            "80 cl d'eau",
+            "Huile d'olive, sel, poivre"
+          ],
+          "etapes": [
+            "Couper la viande en gros cubes, piquer l'oignon des clous de girofle, couper les légumes en gros morceaux.",
+            "Mode Dorer avec l'huile : faire revenir la viande 5 min.",
+            "Ajouter les légumes, l'oignon et le bouquet garni.",
+            "Couvrir d'eau, saler, poivrer.",
+            "35 min sous pression, puis laisser reposer quelques minutes."
+          ],
+          "notes": [
+            "Servir avec moutarde, cornichons et gros sel (ajout)."
+          ],
+          "source": {
+            "titre": "Pot au feu au Cookeo (750g)",
+            "url": "https://www.750g.com/pot-au-feu-au-cookeo-r208868.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p04",
+          "type": "Viande",
+          "titre": "Paupiettes de veau à la crème",
+          "appareil": "Cookéo",
+          "duree": "32 min (sous pression 10 min)",
+          "categorie": "Veau",
+          "base": 4,
+          "ingredients": [
+            "4 paupiettes de veau",
+            "10 cl de crème fraîche",
+            "10 cl de fond de veau",
+            "10 oignons grelots",
+            {
+              "t": "1 bouquet garni",
+              "r": "Fruits et légumes"
+            },
+            "1 noisette de beurre",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Éplucher les oignons grelots.",
+            "Mode Dorer avec le beurre : revenir les oignons 2 min.",
+            "Colorer les paupiettes 5 min de tous les côtés, puis les sortir.",
+            "Délayer le fond de veau dans la crème, verser dans la cuve, saler légèrement, poivrer.",
+            "Remettre les paupiettes (et le bouquet garni), 10 min sous pression.",
+            "Servir avec une purée."
+          ],
+          "notes": [
+            "Le bouquet garni est dans la liste mais pas dans les étapes de la page : ajouté avec les paupiettes. La page suggère 5 cl de vin blanc en option."
+          ],
+          "source": {
+            "titre": "Paupiettes de veau au Cookeo (750g)",
+            "url": "https://www.750g.com/paupiettes-de-veau-au-cookeo-r208820.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p05",
+          "type": "Viande",
+          "titre": "Osso bucco à l'orange",
+          "appareil": "Cookéo",
+          "duree": "52 min (sous pression 35 min)",
+          "categorie": "Veau",
+          "base": 4,
+          "ingredients": [
+            "1 kg de jarret de veau en osso bucco",
+            "1 oignon",
+            "3 gousses d'ail",
+            "2 carottes",
+            "3 tomates",
+            "1 orange (pour le zeste)",
+            "3 c. à soupe de concentré de tomates",
+            "50 cl de vin blanc sec",
+            "30 g de farine",
+            "4 c. à soupe d'huile d'olive",
+            "3 branches de persil plat",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Hacher l'oignon et l'ail, couper les carottes en rondelles, concasser les tomates.",
+            "Fariner légèrement la viande.",
+            "Mode Dorer avec l'huile : dorer l'oignon 2 min, puis la viande 5 min des deux côtés.",
+            "Ajouter carottes, ail, tomates, concentré, zeste d'orange et vin ; saler, poivrer.",
+            "35 min sous pression.",
+            "Parsemer de persil haché et servir."
+          ],
+          "notes": [
+            "Seul le zeste de l'orange est utilisé (pas de sucre ajouté)."
+          ],
+          "source": {
+            "titre": "Osso bucco au Cookeo (750g)",
+            "url": "https://www.750g.com/osso-bucco-au-cookeo-r208855.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p06",
+          "type": "Viande",
+          "titre": "Saucisses aux lentilles",
+          "appareil": "Cookéo",
+          "duree": "35 min (sous pression 20 min)",
+          "categorie": "Porc",
+          "base": 4,
+          "ingredients": [
+            "400 g de lentilles vertes",
+            "4 saucisses",
+            "125 g de lardons",
+            "2 carottes",
+            "1 oignon",
+            "1 gousse d'ail",
+            "1 feuille de laurier",
+            "2 branches de persil",
+            "1 l de bouillon de légumes",
+            "Huile d'olive, sel, poivre"
+          ],
+          "etapes": [
+            "Hacher l'oignon et l'ail, couper les carottes en petits dés.",
+            "Mode Dorer avec l'huile : dorer oignon, saucisses et lardons 5 min.",
+            "Ajouter carottes, ail, laurier et lentilles ; saler, poivrer.",
+            "Verser le bouillon, 20 min sous pression.",
+            "Servir parsemé de persil."
+          ],
+          "source": {
+            "titre": "Saucisse aux lentilles au Cookeo (750g)",
+            "url": "https://www.750g.com/saucisse-aux-lentilles-au-cookeo-r208875.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p07",
+          "type": "Viande",
+          "titre": "Poulet basquaise",
+          "appareil": "Cookéo",
+          "duree": "30 min (sous pression 13 min)",
+          "categorie": "Poulet",
+          "base": 4,
+          "ingredients": [
+            "8 hauts de cuisses de poulet",
+            "3 poivrons (rouge, vert, jaune)",
+            "200 g de tomates concassées",
+            "10 cl de vin blanc",
+            "5 cl d'eau",
+            "1 oignon",
+            "2 gousses d'ail",
+            "2 c. à soupe de farine",
+            "Piment d'Espelette (¼ c. à café)",
+            "Thym",
+            "2 c. à soupe d'huile d'olive",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Couper les poivrons en lamelles, émincer l'oignon, hacher l'ail.",
+            "Fariner légèrement le poulet.",
+            "Mode Dorer avec l'huile : colorer le poulet 2 min.",
+            "Ajouter l'oignon, puis le vin, mélanger.",
+            "Ajouter poivrons, tomates, thym, piment, ail et eau.",
+            "13 min sous pression. Servir avec du riz ou une purée."
+          ],
+          "notes": [
+            "Tomates et thym figurent dans la liste de la page mais pas dans ses étapes : ajoutés avec les poivrons. Piment d'Espelette : doux, peut être supprimé."
+          ],
+          "source": {
+            "titre": "Poulet basquaise au Cookeo (750g)",
+            "url": "https://www.750g.com/poulet-basquaise-au-cookeo-r208808.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p08",
+          "type": "Viande",
+          "titre": "Rôti de porc aux pommes de terre",
+          "appareil": "Cookéo",
+          "duree": "36 min (sous pression 16 min)",
+          "categorie": "Porc",
+          "base": 4,
+          "ingredients": [
+            "700 g de rôti de porc",
+            "4 pommes de terre",
+            "15 cl de vin blanc sec",
+            "5 cl de fond de veau",
+            "1 oignon",
+            "2 gousses d'ail",
+            "1 branche de thym",
+            "3 c. à soupe d'huile",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Éplucher les pommes de terre, les couper en cubes ; émincer l'oignon, couper l'ail en deux.",
+            "Mode Dorer avec l'huile : dorer le rôti, les pommes de terre, l'ail et l'oignon 5 min.",
+            "Ajouter le vin, le fond, le thym, sel et poivre.",
+            "16 min sous pression. Servir aussitôt."
+          ],
+          "notes": [
+            "Cuisson courte pour un rôti : vérifier la cuisson à cœur (70 °C environ) avant de servir."
+          ],
+          "source": {
+            "titre": "Rôti de porc et pommes de terre au Cookeo (750g)",
+            "url": "https://www.750g.com/roti-de-porc-a-la-pomme-de-terre-au-cookeo-r208809.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p09",
+          "type": "Viande",
+          "titre": "Filet mignon sauce moutarde",
+          "appareil": "Cookéo",
+          "duree": "40 min (sous pression 15 min)",
+          "categorie": "Porc",
+          "base": 4,
+          "ingredients": [
+            "800 g de filet mignon de porc",
+            "4 échalotes",
+            "2 tomates",
+            "4 c. à soupe de moutarde",
+            {
+              "t": "1 bouquet garni",
+              "r": "Fruits et légumes"
+            },
+            "20 cl de bouillon de légumes",
+            "1 c. à soupe de farine",
+            "20 cl de crème fraîche épaisse",
+            "20 g de beurre",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Couper le filet en morceaux, les tomates en dés, hacher les échalotes.",
+            "Mode Dorer : beurre et farine 1 min, puis échalotes et viande 2 min.",
+            "Ajouter bouillon, bouquet garni et tomates ; saler, poivrer.",
+            "15 min sous pression.",
+            "Mélanger crème et moutarde, les verser dans la cuve, 10 min en maintien au chaud.",
+            "Rectifier l'assaisonnement."
+          ],
+          "source": {
+            "titre": "Filet mignon au Cookeo (750g)",
+            "url": "https://www.750g.com/filet-mignon-au-cookeo-r208864.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p10",
+          "type": "Poisson",
+          "titre": "Truites au four, thym et citron",
+          "appareil": "Four",
+          "duree": "25 min (four 15 min)",
+          "categorie": "Poisson (truite)",
+          "base": 2,
+          "ingredients": [
+            {
+              "t": "2 truites vidées",
+              "r": "Boucherie et poissonnerie"
+            },
+            "2 c. à soupe de thym",
+            "10 c. à soupe d'huile d'olive",
+            "1 citron",
+            "Quelques feuilles de laurier",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Mélanger thym, huile, sel et poivre.",
+            "Mettre les truites dans un plat, glisser 1 à 2 c. à soupe du mélange à l'intérieur.",
+            "Ajouter dedans des demi-tranches de citron et le laurier.",
+            "Verser le reste de l'huile dessus.",
+            "Four 200 °C, 15 min."
+          ],
+          "notes": [
+            "La page compte 3 tranches de citron pour 2 truites. Attention aux arêtes."
+          ],
+          "source": {
+            "titre": "Truite au four thym et huile d'olive (Ptitchef)",
+            "url": "https://www.ptitchef.com/recettes/plat/truite-au-four-thym-et-huile-d-olive-fid-1570910",
+            "base": "source : 2 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p11",
+          "type": "Légumes, œufs et soupes",
+          "titre": "Gratin dauphinois",
+          "appareil": "Four",
+          "duree": "1 h 15 (four 45 min)",
+          "categorie": "Sans viande",
+          "base": 6,
+          "ingredients": [
+            "1 kg de pommes de terre à chair ferme",
+            "2 gousses d'ail",
+            "120 g de gruyère râpé",
+            "30 cl de crème liquide",
+            "25 g de beurre",
+            "50 cl de lait",
+            "Noix de muscade",
+            {
+              "t": "1 bouquet garni",
+              "r": "Fruits et légumes"
+            },
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Peler les pommes de terre et les couper en fines tranches.",
+            "À la cocotte : porter le lait à ébullition, ajouter beurre, bouquet garni et muscade, 10 min à feu très doux.",
+            "Ajouter les pommes de terre et une demi-gousse d'ail hachée ; frotter le plat avec l'ail restant.",
+            "Mettre les pommes de terre dans le plat, retirer le bouquet garni, ajouter la crème à la sauce et napper.",
+            "Four 180 °C environ 35 min, ajouter le gruyère, encore au moins 10 min."
+          ],
+          "notes": [
+            "Peut accompagner une viande ou se servir avec une salade."
+          ],
+          "source": {
+            "titre": "Gratin dauphinois maison (750g)",
+            "url": "https://www.750g.com/gratin-dauphinois-r17144.htm",
+            "base": "source : 6 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p12",
+          "type": "Légumes, œufs et soupes",
+          "titre": "Quiche lorraine",
+          "appareil": "Four",
+          "duree": "1 h (four 45 min)",
+          "categorie": "Porc (lardons)",
+          "base": 8,
+          "ingredients": [
+            "1 pâte feuilletée",
+            "200 g de lardons",
+            "3 œufs",
+            "20 cl de crème fraîche épaisse entière",
+            "15 cl de lait",
+            "Noix de muscade",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Garnir un moule de 28 cm avec la pâte.",
+            "Griller les lardons à la poêle, les répartir sur la pâte.",
+            "Mélanger crème, œufs, sel, poivre et muscade, puis le lait.",
+            "Verser sur les lardons.",
+            "Four 180 °C, 45 min."
+          ],
+          "notes": [
+            "La page indique « 8 » sans préciser parts ou personnes : une quiche de 28 cm, environ 4 personnes en plat avec une salade (estimation)."
+          ],
+          "source": {
+            "titre": "Quiche lorraine maison, la recette facile (Ptitchef)",
+            "url": "https://www.ptitchef.com/recettes/plat/quiche-lorraine-la-recette-facile-fid-1565449",
+            "base": "source : 8"
+          }
+        },
+        {
+          "id": "2026-50-p13",
+          "type": "Légumes, œufs et soupes",
+          "titre": "Soupe au chou",
+          "appareil": "Casserole",
+          "duree": "45 min (cuisson 30 min)",
+          "categorie": "Sans viande",
+          "base": 4,
+          "ingredients": [
+            {
+              "t": "0,5 chou vert",
+              "e": false
+            },
+            "1 oignon",
+            "1 gousse d'ail",
+            "2 carottes",
+            "3 pommes de terre",
+            "1 cube de bouillon",
+            "Eau (pour couvrir)",
+            "Huile d'olive, sel, poivre"
+          ],
+          "etapes": [
+            "Dans une grande casserole, faire revenir l'oignon et l'ail émincés dans l'huile.",
+            "Avant qu'ils colorent, ajouter les carottes et les pommes de terre en petits dés.",
+            "Ajouter le chou en morceaux, couvrir d'eau, saler, poivrer, ajouter le cube.",
+            "Porter à ébullition puis cuire 30 min à feu moyen."
+          ],
+          "notes": [
+            "La page dit « 1/2 chou » sans préciser lequel : chou vert retenu (hypothèse)."
+          ],
+          "source": {
+            "titre": "Soupe au chou simple (Ptitchef)",
+            "url": "https://www.ptitchef.com/recettes/plat/soupe-au-chou-simple-fid-1567174",
+            "base": "source : 4"
+          }
+        },
+        {
+          "id": "2026-50-p14",
+          "type": "Légumes, œufs et soupes",
+          "titre": "Gratin de chou-fleur au comté",
+          "appareil": "Four",
+          "duree": "45 min (four 10 min)",
+          "categorie": "Sans viande",
+          "base": 4,
+          "ingredients": [
+            "1 kg de chou-fleur",
+            "20 cl de lait demi-écrémé",
+            "20 cl de crème liquide entière",
+            "150 g de comté",
+            "50 g de beurre",
+            "30 g de farine",
+            "Vinaigre",
+            "2 pincées de noix de muscade",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Séparer le chou-fleur en bouquets, les laver à l'eau vinaigrée.",
+            "Les cuire 20 min à l'eau bouillante salée.",
+            "Béchamel à la casserole : beurre, farine, puis lait froid et crème, jusqu'à épaississement.",
+            "Couper le comté en petits dés, en mettre la moitié dans la sauce.",
+            "Plat : chou-fleur, sauce, reste du comté et une pincée de muscade.",
+            "Four préchauffé thermostat 6-7 (180 à 210 °C), environ 10 min."
+          ],
+          "source": {
+            "titre": "Gratin de chou-fleur (750g)",
+            "url": "https://www.750g.com/gratin-de-chou-fleur-r14259.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p15",
+          "type": "Légumes, œufs et soupes",
+          "titre": "Épinards à la crème et œufs",
+          "appareil": "Poêle",
+          "duree": "20 min",
+          "categorie": "Sans viande",
+          "base": 3,
+          "ingredients": [
+            "350 g de pousses d'épinards",
+            "3 œufs",
+            "80 g de crème fraîche",
+            "45 g de beurre",
+            "1 gousse d'ail",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Dans une sauteuse, dorer l'ail haché dans le beurre, ajouter les épinards lavés et égouttés.",
+            "Quand ils ont réduit, ajouter la crème, saler, poivrer.",
+            "Quand la crème a épaissi, casser les œufs sur les épinards, couvrir et cuire quelques minutes.",
+            "Servir dès que les blancs sont pris."
+          ],
+          "source": {
+            "titre": "Épinards à la crème et œufs (Ptitchef)",
+            "url": "https://www.ptitchef.com/recettes/plat/epinards-a-la-creme-et-oeufs-fid-1572448",
+            "base": "source : 3"
+          }
+        },
+        {
+          "id": "2026-50-p16",
+          "type": "Viande",
+          "titre": "Cuisses de poulet rôties au beurre d'ail",
+          "appareil": "Air fryer",
+          "duree": "40 min (air fryer 30 min)",
+          "categorie": "Poulet",
+          "base": 4,
+          "ingredients": [
+            "4 cuisses de poulet",
+            "40 g de beurre mou",
+            "0,5 c. à café d'ail en poudre",
+            "1 c. à café de thym séché",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Mélanger le beurre mou avec l'ail en poudre, le thym, le sel et le poivre.",
+            "En badigeonner les cuisses de poulet.",
+            "Les poser dans le panier, programme Roast : 190 °C, 30 min.",
+            "Servir avec une salade, une purée de légumes ou des frites."
+          ],
+          "notes": [
+            "Des pommes de terre grenailles cuites à part peuvent accompagner le plat (ajout, non chiffré par la page)."
+          ],
+          "source": {
+            "titre": "Cuisse de poulet au Air Fryer (750g)",
+            "url": "https://www.750g.com/cuisse-de-poulet-au-air-fryer-r209257.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p17",
+          "type": "Viande",
+          "titre": "Blancs de poulet à l'ail et au paprika",
+          "appareil": "Air fryer",
+          "duree": "23 min (air fryer 18 min + 5 min de repos)",
+          "categorie": "Poulet",
+          "base": 4,
+          "ingredients": [
+            "4 blancs de poulet",
+            "2 c. à soupe d'huile d'olive",
+            "1 c. à café de sel",
+            "1 c. à soupe d'ail en poudre",
+            "1 c. à café de paprika",
+            "1 c. à café d'herbes de Provence",
+            "Poivre"
+          ],
+          "etapes": [
+            "Dans une assiette creuse, mélanger l'huile, le sel, l'ail en poudre, le paprika, les herbes et le poivre.",
+            "Enrober les blancs entiers de ce mélange en les retournant plusieurs fois.",
+            "Laisser reposer 5 min à température ambiante.",
+            "Les égoutter, les poser dans le panier : 180 °C, 18 min.",
+            "Servir aussitôt, bien chaud."
+          ],
+          "notes": [
+            "La page propose aussi des « épices mexicaines » à la place du paprika (elles peuvent contenir du piment) : non retenu.",
+            "Accompagnement non prévu par la page : haricots verts, riz ou purée au choix."
+          ],
+          "source": {
+            "titre": "Blanc de poulet au Air Fryer (750g)",
+            "url": "https://www.750g.com/blanc-de-poulet-au-air-fryer-r209266.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p18",
+          "type": "Poisson",
+          "titre": "Pavés de saumon à la ciboulette",
+          "appareil": "Air fryer",
+          "duree": "15 min (air fryer 10 min)",
+          "categorie": "Poisson (saumon)",
+          "base": 4,
+          "ingredients": [
+            "4 pavés de saumon avec la peau",
+            "1 c. à soupe d'huile d'olive",
+            "4 pincées de sel",
+            "1 tour de moulin de poivre noir",
+            "1 c. à soupe de ciboulette ciselée (facultatif)"
+          ],
+          "etapes": [
+            "Poser les pavés dans le panier, peau dessous.",
+            "Badigeonner d'huile d'olive, saler, poivrer.",
+            "Air fryer 200 °C, 10 min.",
+            "Sortir délicatement à la spatule, poivrer et parsemer de ciboulette."
+          ],
+          "notes": [
+            "Accompagnement non prévu par la page : la fondue de poireaux au Thermomix (autre recette de la liste) ou des légumes vapeur. Vérifier l'absence d'arêtes."
+          ],
+          "source": {
+            "titre": "Pavés de saumon au Air Fryer (750g)",
+            "url": "https://www.750g.com/paves-de-saumon-au-air-fryer-r209272.htm",
+            "base": "source : 4 pavés"
+          }
+        },
+        {
+          "id": "2026-50-p19",
+          "type": "Viande",
+          "titre": "Steak haché à l'ail et aux herbes",
+          "appareil": "Air fryer",
+          "duree": "15 min (air fryer 10 min)",
+          "categorie": "Bœuf haché",
+          "base": 2,
+          "ingredients": [
+            "2 steaks hachés",
+            "1 filet d'huile d'olive",
+            "1 pincée de sel",
+            "1 tour de moulin de poivre",
+            "1 pincée d'herbes de Provence",
+            "1 pincée d'ail en poudre"
+          ],
+          "etapes": [
+            "Huiler les steaks sur les deux faces, puis saler, poivrer, ajouter les herbes et l'ail en poudre.",
+            "Préchauffer l'air fryer à 200 °C, poser les steaks dans le panier sans les superposer.",
+            "Cuire environ 10 min en les retournant à mi-cuisson.",
+            "Les laisser reposer quelques minutes avant de servir."
+          ],
+          "notes": [
+            "Viande hachée : bien cuire à cœur (précaution ajoutée, non précisée par la page).",
+            "Accompagnement non prévu par la page : purée, haricots verts ou chou-fleur rôti."
+          ],
+          "source": {
+            "titre": "Steak haché au Air Fryer (750g)",
+            "url": "https://www.750g.com/steak-hache-au-air-fryer-r209512.htm",
+            "base": "source : 2 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p20",
+          "type": "Légumes, œufs et soupes",
+          "titre": "Chou-fleur rôti au paprika et au citron",
+          "appareil": "Air fryer",
+          "duree": "25 min (air fryer 15 min)",
+          "categorie": "Sans viande",
+          "base": 4,
+          "ingredients": [
+            "1 chou-fleur",
+            "3 c. à soupe d'huile d'olive",
+            "1 c. à soupe de jus de citron",
+            "0,5 c. à café de paprika",
+            "0,5 c. à café d'ail en poudre",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Couper le chou-fleur en petits bouquets et les mettre dans un saladier.",
+            "Ajouter l'huile, le jus de citron, le paprika, l'ail en poudre, le sel et le poivre, mélanger.",
+            "Les mettre dans le panier, programme Air Fry ou Rôti : 200 °C, 15 min.",
+            "Servir aussitôt."
+          ],
+          "notes": [
+            "Accompagnement de viande ou de poisson ; avec un œuf ou un fromage de brebis, il devient un plat (ajout, non chiffré)."
+          ],
+          "source": {
+            "titre": "Chou-fleur au Air Fryer (750g)",
+            "url": "https://www.750g.com/chou-fleur-au-air-fryer-r209258.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p21",
+          "type": "Légumes, œufs et soupes",
+          "titre": "Velouté de potimarron",
+          "appareil": "Thermomix",
+          "duree": "45 min (cuisson 30 min)",
+          "categorie": "Sans viande",
+          "base": 6,
+          "ingredients": [
+            "1 potimarron (1,2 kg)",
+            "250 g de pommes de terre",
+            "2 oignons",
+            "2 échalotes",
+            "5 cl d'huile",
+            "1 cube de bouillon",
+            "60 cl d'eau",
+            "Sel"
+          ],
+          "etapes": [
+            "Oignons et échalotes coupés en deux dans le bol : 5 s / vitesse 5, racler, ajouter l'huile : 5 min / 90 °C / vitesse mijotage.",
+            "Ajouter le potimarron épluché, épépiné et coupé en dés, et les pommes de terre en dés : 10 min / 90 °C / vitesse mijotage.",
+            "Ajouter le cube, l'eau et une pointe de sel : 20 min / 100 °C.",
+            "En fin de cuisson, retirer la moitié de l'eau, puis mixer 2 min / vitesse 10.",
+            "Servir chaud."
+          ],
+          "notes": [
+            "La vitesse des 20 min de cuisson n'est pas indiquée par la page. « Retirer la moitié de l'eau » : formulation fautive de la page, à interpréter (retirer environ la moitié du liquide avant de mixer pour un velouté plus épais)."
+          ],
+          "source": {
+            "titre": "Velouté de potimarron au thermomix (750g)",
+            "url": "https://www.750g.com/veloute-de-potimarron-au-thermomix-r92833.htm",
+            "base": "source : 6 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p22",
+          "type": "Légumes, œufs et soupes",
+          "titre": "Soupe de poireaux et pommes de terre",
+          "appareil": "Thermomix",
+          "duree": "45 min (cuisson 30 min)",
+          "categorie": "Sans viande",
+          "base": 6,
+          "ingredients": [
+            "500 g de poireaux",
+            "200 g de pommes de terre",
+            "2 petits oignons",
+            "1 l d'eau",
+            "1 cube de bouillon",
+            "180 g de crème",
+            "2 pincées de sel"
+          ],
+          "etapes": [
+            "Couper les pommes de terre en morceaux, les poireaux en rondelles, émincer l'oignon.",
+            "Poireaux et oignon dans le bol : 5 s / vitesse 5.",
+            "Ajouter les pommes de terre, l'eau et le cube de bouillon : 30 min / Varoma / vitesse mijotage.",
+            "Mixer 2 min / vitesse 10.",
+            "Ajouter la crème : 20 s / vitesse 4. Servir."
+          ],
+          "notes": [
+            "La quantité de crème n'est pas rappelée dans les étapes : les 180 g de la liste sont utilisés. Le réglage Varoma est donné sans température par la page."
+          ],
+          "source": {
+            "titre": "Soupe de poireaux et pommes de terre au Thermomix (750g)",
+            "url": "https://www.750g.com/soupe-de-poireaux-et-pommes-de-terre-au-thermomix-r93572.htm",
+            "base": "source : 6 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p23",
+          "type": "Légumes, œufs et soupes",
+          "titre": "Soupe à l'oignon",
+          "appareil": "Thermomix",
+          "duree": "45 min (cuisson 30 min)",
+          "categorie": "Sans viande",
+          "base": 4,
+          "ingredients": [
+            "3 oignons",
+            "1 l d'eau",
+            "2 c. à soupe de beurre",
+            "1 c. à soupe de farine",
+            "1 cube de bouillon de volaille",
+            "Croûtons",
+            "Fromage râpé"
+          ],
+          "etapes": [
+            "Beurre en morceaux dans le bol : 1 min / 90 °C / vitesse 1.",
+            "Ajouter les oignons coupés en deux : 5 s / vitesse 8, puis 3 min / 100 °C / vitesse 1.",
+            "Ajouter la farine : 10 s / vitesse 4.",
+            "Ajouter l'eau et le cube de bouillon : 25 min / 100 °C / vitesse 1.",
+            "Verser dans une soupière, servir avec des croûtons et du fromage râpé."
+          ],
+          "notes": [
+            "Croûtons et fromage râpé : cités par la page pour servir, sans quantité."
+          ],
+          "source": {
+            "titre": "Soupe à l'oignon au thermomix (750g)",
+            "url": "https://www.750g.com/soupe-a-loignon-au-thermomix-r93340.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p24",
+          "type": "Légumes, œufs et soupes",
+          "titre": "Fondue de poireaux (accompagnement)",
+          "appareil": "Thermomix",
+          "duree": "21 min (cuisson 11 min)",
+          "categorie": "Sans viande",
+          "base": 4,
+          "ingredients": [
+            "600 g de poireaux",
+            "1 c. à soupe d'huile d'olive",
+            "30 g de beurre demi-sel",
+            "50 g de crème épaisse",
+            "15 cl d'eau",
+            "1 c. à café de moutarde de Dijon",
+            "2 pincées de sel",
+            "2 pincées de poivre noir"
+          ],
+          "etapes": [
+            "Poireaux en rondelles, huile d'olive et beurre dans le bol : 3 min 30 s / Varoma (120 °C) / vitesse 2.",
+            "Ajouter l'eau : 19 min / Varoma (120 °C) / sens inverse / vitesse 2.",
+            "Racler, ajouter la crème, la moutarde, le sel et le poivre : 1 min / Varoma (120 °C) / sens inverse / vitesse 2.",
+            "Transvaser, rectifier l'assaisonnement et servir chaud."
+          ],
+          "notes": [
+            "Accompagne très bien le poisson ou la volaille. La page propose en option du piment d'Espelette et du vin blanc : non retenus. Elle écrit « crème fraîche » dans les étapes et « crème épaisse » dans la liste."
+          ],
+          "source": {
+            "titre": "Fondue de poireaux au Thermomix (750g)",
+            "url": "https://www.750g.com/fondue-de-poireaux-au-thermomix-r208790.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p25",
+          "type": "Poisson",
+          "titre": "Papillotes de poisson et tagliatelles de carottes",
+          "appareil": "Thermomix",
+          "duree": "36 min (Varoma 30 min)",
+          "categorie": "Poisson",
+          "base": 4,
+          "ingredients": [
+            "800 g de filets de poisson",
+            "800 g de pommes de terre à chair ferme",
+            "500 g de carottes",
+            "100 g de poireaux",
+            "1 tomate",
+            "1 citron",
+            "50 g de crème fraîche épaisse",
+            "4 c. à café de moutarde",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Dans le bol : 200 g de carottes et le poireau en morceaux, 6 s / vitesse 5.",
+            "Ajouter la tomate coupée en quatre et 500 g d'eau. Pommes de terre en rondelles dans le panier ; le reste des carottes en tagliatelles (économe) dans le Varoma.",
+            "Sur chaque feuille d'aluminium : un filet de poisson, un filet de citron, 1 c. à café de moutarde, 1 c. à café de crème fraîche, sel et poivre. Fermer les papillotes.",
+            "Les poser sur le plateau du Varoma, panier et Varoma en place : 30 min / Varoma / vitesse 1.",
+            "Ajouter 30 g de crème fraîche dans le bol : 30 s / vitesse 10. Servir cette sauce avec les papillotes et les légumes."
+          ],
+          "notes": [
+            "Poisson au choix (cabillaud, colin) : la page dit seulement « filets de poisson ». Écarts de la page : sel et poivre cités dans les étapes seulement ; 500 g de carottes en liste mais 200 g utilisés à l'étape 1 ; 50 g de crème en liste mais 30 g à l'étape 5."
+          ],
+          "source": {
+            "titre": "Papillotes de poisson et tagliatelles de carottes thermomix (750g)",
+            "url": "https://www.750g.com/papillotes-de-poisson-et-tagliatelles-de-carottes-thermomix-r21803.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p26",
+          "type": "Poisson",
+          "titre": "Dos de cabillaud sur fondue de fenouil, écailles de chorizo",
+          "appareil": "Four",
+          "duree": "35 min (four 15 min)",
+          "categorie": "Poisson (cabillaud)",
+          "base": 4,
+          "ingredients": [
+            "4 dos de cabillaud",
+            "4 fenouils",
+            "32 fines tranches de chorizo doux",
+            "40 g de beurre salé",
+            "1 jus de citron",
+            "Estragon",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Cuire les bulbes de fenouil à la vapeur et les réserver.",
+            "Les faire revenir à la poêle pour les braiser, arroser de jus de citron, saler, poivrer.",
+            "Préchauffer le four à 200 °C (thermostat 6-7). Huiler légèrement un plat.",
+            "Y étaler les fenouils braisés, poser les dos de cabillaud dessus et couvrir chacun de 8 tranches de chorizo qui se chevauchent. Enfourner 15 min.",
+            "Dresser le cabillaud sur la fondue de fenouil et parsemer de petits zestes de citron."
+          ],
+          "notes": [
+            "Estragon et beurre salé sont dans la liste de la page mais pas dans sa méthode (beurre pour la poêle, estragon pour parfumer : usage non précisé). Le chorizo est doux ; la page ne cite pas de piment. Fenouil : 4 bulbes pour 4 dos de cabillaud."
+          ],
+          "source": {
+            "titre": "Dos de cabillaud en écailles de chorizo (750g)",
+            "url": "https://www.750g.com/dos-de-cabillaud-en-ecailles-de-chorizp-r70623.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p27",
+          "type": "Viande",
+          "titre": "Parmentier de viande hachée à la courge butternut",
+          "appareil": "Four",
+          "duree": "45 min (four 30 min)",
+          "categorie": "Bœuf haché",
+          "base": 4,
+          "ingredients": [
+            "4 pommes de terre",
+            "4 carottes",
+            {
+              "t": "0,5 courge butternut",
+              "e": false
+            },
+            "350 g de viande hachée",
+            "1 oignon",
+            "10 cl de vin blanc",
+            "1 cube de bouillon",
+            "Lait, un peu",
+            "Comté râpé",
+            "Thym",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Couper tous les légumes en dés et les cuire à l'eau bouillante avec le cube de bouillon.",
+            "Égoutter, mixer avec un peu de lait pour faire une purée ; saler, poivrer, ajouter du thym.",
+            "Faire dorer l'oignon, ajouter la viande hachée et la dorer 5 min.",
+            "Verser le vin blanc et laisser mijoter à feu doux.",
+            "Dans un plat : la moitié de la purée, la viande, puis le reste de la purée ; parsemer de comté râpé.",
+            "Four 200 °C, 30 min."
+          ],
+          "notes": [
+            "Cube de bouillon, lait, sel, poivre et comté sont dans la méthode de la page mais pas dans sa liste, sans quantité. Viande hachée : bien cuire à cœur."
+          ],
+          "source": {
+            "titre": "Parmentier multi-légumes (750g)",
+            "url": "https://www.750g.com/parmentier-multi-legumes-r40594.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p28",
+          "type": "Viande",
+          "titre": "Steak aux échalotes",
+          "appareil": "Poêle",
+          "duree": "25 min (cuisson 5 min)",
+          "categorie": "Bœuf",
+          "base": 4,
+          "ingredients": [
+            "4 steaks de bœuf (150 g chacun)",
+            "3 échalotes",
+            "100 g de beurre doux",
+            "Huile d'olive",
+            "Sel fin, poivre du moulin"
+          ],
+          "etapes": [
+            "Éplucher et émincer finement les échalotes.",
+            "Chauffer la poêle avec un filet d'huile ; quand elle fume, saisir les steaks, saler et poivrer, les retourner après 2 min, saler et poivrer de nouveau.",
+            "Cuisson : 3 min pour saignant, 4 min pour à point, 5 à 6 min pour bien cuit. Garder les steaks au chaud dans un four à 58 °C maximum.",
+            "Dans la même poêle : échalotes à feu moyen en décollant les sucs ; après 1 min, ajouter le beurre et baisser le feu, remuer 2 min.",
+            "Verser sur les steaks et servir sans attendre."
+          ],
+          "notes": [
+            "Une poêlée de blettes ou de haricots verts peut l'accompagner (ajout, non chiffré par la page)."
+          ],
+          "source": {
+            "titre": "Steak aux échalotes (Ptitchef)",
+            "url": "https://www.ptitchef.com/recettes/plat/steak-aux-echalotes-fid-1575020",
+            "base": "source : 4"
+          }
+        },
+        {
+          "id": "2026-50-p29",
+          "type": "Viande",
+          "titre": "Foie de veau aux oignons rouges",
+          "appareil": "Poêle",
+          "duree": "20 min (cuisson 15 min)",
+          "categorie": "Foie de veau",
+          "base": 2,
+          "ingredients": [
+            "2 tranches de foie de veau",
+            "1 oignon rouge",
+            "5 cl de vin blanc",
+            "5 cl de vinaigre de Xérès",
+            "Beurre",
+            "Sel"
+          ],
+          "etapes": [
+            "Faire fondre puis dorer l'oignon en fines lamelles dans un peu de beurre ; le réserver.",
+            "Dans la même poêle, cuire les tranches de foie environ 10 min à feu moyen en les retournant à mi-cuisson ; saler et réserver.",
+            "Déglacer avec le vin blanc et le vinaigre, remettre les oignons et laisser réduire 3 à 4 min.",
+            "Baisser le feu, ajouter une noix de beurre qui fond juste, saler un peu.",
+            "Remettre le foie, couvrir et laisser réchauffer quelques instants avant de servir."
+          ],
+          "notes": [
+            "Quantité de beurre non indiquée par la page ; sel dans la méthode seulement. Cuisson de 10 min : le foie sera plus cuit que dans la version « persillé » de la liste."
+          ],
+          "source": {
+            "titre": "Foie de veau aux oignons rouges (Ptitchef)",
+            "url": "https://www.ptitchef.com/recettes/plat/foie-de-veau-aux-oignons-rouges-fid-139735",
+            "base": "source : 2"
+          }
+        },
+        {
+          "id": "2026-50-p30",
+          "type": "Viande",
+          "titre": "Foie de veau persillé",
+          "appareil": "Poêle",
+          "duree": "22 min (cuisson 7 min)",
+          "categorie": "Foie de veau",
+          "base": 2,
+          "ingredients": [
+            "2 tranches de foie de veau",
+            "3 gousses d'ail",
+            "5 cl de vinaigre de vin rouge",
+            {
+              "t": "0,25 botte de persil plat",
+              "e": false
+            },
+            "Un filet d'huile",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Hacher finement le persil et l'ail.",
+            "Chauffer la poêle avec un filet d'huile, assaisonner le foie et le cuire 1 min sur chaque face (il reste rosé), sans le remuer. Le réserver.",
+            "Faire roussir l'ail, ajouter le vinaigre et déglacer jusqu'à évaporation complète.",
+            "Couper le feu, ajouter le persil, remettre le foie et l'enrober de persillade. Servir immédiatement."
+          ],
+          "notes": [
+            "Cuisson rosée (1 min par face) : à allonger si on le préfère bien cuit. Huile de la poêle citée dans la méthode mais pas dans la liste."
+          ],
+          "source": {
+            "titre": "Foie de veau persillé (750g)",
+            "url": "https://www.750g.com/foie-de-veau-persille-r204046.htm",
+            "base": "source : 2 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p31",
+          "type": "Viande",
+          "titre": "Poulet aux poireaux et à la crème",
+          "appareil": "Poêle",
+          "duree": "1 h 15 (cuisson 1 h)",
+          "categorie": "Poulet",
+          "base": 4,
+          "ingredients": [
+            "1 kg de poulet",
+            "2 poireaux",
+            "2 oignons",
+            "3 tomates",
+            "250 ml de crème liquide",
+            "Huile",
+            "Curry",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Découper le poulet et les légumes en morceaux ; cuire le poulet dans de l'eau salée.",
+            "Pendant ce temps, faire sauter les tomates et les oignons, ajouter les poireaux, saler et poivrer quand ils sont presque cuits, puis verser la crème et le curry.",
+            "Quand le poulet est cuit, le mettre dans la sauce avec un peu de son bouillon et laisser réduire légèrement.",
+            "Servir avec du riz ou des pommes de terre vapeur."
+          ],
+          "notes": [
+            "Les quantités d'huile, de curry, de sel et de poivre ne sont pas indiquées par la page (recette ancienne, à ajuster au goût). Accompagnement ajouté."
+          ],
+          "source": {
+            "titre": "Poulet aux poireaux maison (750g)",
+            "url": "https://www.750g.com/poulet-aux-poireaux-r26945.htm",
+            "base": "source : 4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-p32",
+          "type": "Légumes, œufs et soupes",
+          "titre": "Poireaux, vinaigrette aux œufs",
+          "appareil": "Casserole",
+          "duree": "30 min (cuisson 15 min)",
+          "categorie": "Sans viande",
+          "base": 4,
+          "ingredients": [
+            "4 blancs de poireaux",
+            "1 œuf dur",
+            "1 jaune d'œuf",
+            "5 c. à soupe d'huile d'olive",
+            "1 c. à soupe de moutarde en grains",
+            "1 c. à soupe d'herbes fraîches",
+            "Piment d'Espelette",
+            "Sel"
+          ],
+          "etapes": [
+            "Cuire les blancs de poireaux à l'eau bouillante salée.",
+            "Écraser l'œuf dur à la fourchette, ajouter la moutarde et le jaune d'œuf.",
+            "Assaisonner, puis incorporer l'huile peu à peu, comme pour une mayonnaise.",
+            "Terminer la sauce avec les herbes.",
+            "Napper les poireaux tièdes de cette sauce et servir aussitôt."
+          ],
+          "notes": [
+            "Piment d'Espelette : dans la liste de la page, sans quantité ; à supprimer ou à réduire à une pointe selon les goûts."
+          ],
+          "source": {
+            "titre": "Poireaux, vinaigrette aux œufs (750g)",
+            "url": "https://www.750g.com/poireaux-vinaigrette-aux-oeufs-r5339.htm",
+            "base": "source : 4 personnes"
+          }
+        }
       ]
     }
   }
