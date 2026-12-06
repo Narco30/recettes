@@ -98,7 +98,7 @@
   }
   function ingr(x) {
     if (typeof x === 'string') return lireLigne(x);
-    if (x && x.t) { var o = lireLigne(x.t); if (x.r) o.rayon = x.r; if (x.n) o.cle = x.n; if (x.base) o.base = true; return o; }
+    if (x && x.t) { var o = lireLigne(x.t); if (x.r) o.rayon = x.r; if (x.n) o.cle = x.n; if (x.base) o.base = true; if (x.e === false) o.entier = false; return o; }
     return x;
   }
   function estBase(i) {
@@ -137,9 +137,11 @@
   function texteIngr(i, f) {
     i = ingr(i);
     if (i.q == null) return cap((i.qt ? i.qt + ' ' : '') + i.nom + (i.cpl ? ', ' + i.cpl : ''));
-    var q = arrondir(i.q * f, i.u, i.entier !== false && !i.u);
-    var nom = i.u ? i.nom : (q > 1 && i.pl ? i.pl : i.nom);
-    var s = fmtNb(q) + ' ' + (i.u ? i.u + ' ' + deDe(nom) : '') + nom + (i.cpl ? ', ' + i.cpl : '');
+    var q = f === 1 ? i.q : arrondir(i.q * f, i.u, i.entier !== false && !i.u), u = i.u;
+    if (u === 'cl' && q >= 100) { u = 'l'; q = Math.round(q) / 100; }
+    else if (u === 'g' && q >= 1000) { u = 'kg'; q = Math.round(q / 10) / 100; }
+    var nom = u ? i.nom : (q > 1 && i.pl ? i.pl : i.nom);
+    var s = fmtNb(q) + ' ' + (u ? u + ' ' + deDe(nom) : '') + nom + (i.cpl ? ', ' + i.cpl : '');
     return s.replace(/\s+/g, ' ').replace(/d' /g, "d'");
   }
 
