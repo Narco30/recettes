@@ -42,8 +42,26 @@
   }
   // Clé d'un ingrédient pour le placard et le regroupement : « 3 brins de persil plat » → « persil plat ».
   function cleNom(s) {
-    return norm(s).replace(/^((un|une|quelque|petit|gros|grosse) )?(brin|branche|feuille|gousse|tranche|botte|bouquet|pincee|filet|morceau|boite|sachet|pot|verre|cube) (d |de |du )?/, '')
+    return norm(s).replace(/^((un|une|quelque|petit|gros|grosse) )?(brin|branche|feuille|gousse|tranche|botte|bouquet|poignee|pincee|filet|morceau|boite|sachet|pot|verre|cube) (d |de |du )?/, '')
       .replace(/^(du|de la|de|d|des) /, '');
+  }
+  // Produits vus sur la page publique d'Uni-Vert (data/univert.json, mis à jour chaque semaine).
+  var UV = [], UVinfo = null;
+  function chargerUV() {
+    return fetch('data/univert.json', { cache: 'no-cache' }).then(function (r) { return r.json(); })
+      .then(function (u) { UVinfo = u; UV = (u.produits || []).map(norm); }).catch(function () {});
+  }
+  function chezUV(nomIngr) {
+    var n = cleNom(nomIngr);
+    return UV.some(function (p) { return n === p || n.indexOf(p + ' ') === 0; });
+  }
+  function nomsUV(r) {
+    var vus = [];
+    (r.ingredients || []).forEach(function (x) {
+      var i = ingr(x);
+      if (!estBase(i) && chezUV(i.cle || i.nom)) { var n = nomCourt(i.cle || i.nom).replace(/\s*\(.*$/, ''); if (vus.indexOf(n) < 0) vus.push(n); }
+    });
+    return vus;
   }
   function nomCourt(s) {
     return cap(String(s || '').replace(/^(brins?|branches?|feuilles?|gousses?|tranches?|bottes?|bouquets?|morceaux?|bo[iî]tes?|sachets?|pots?|cubes?)\s+(de |d'|d’|du )/i, ''));
@@ -319,15 +337,16 @@
     var portions = (choix && choix.portions) || portionsVues[r.id] || portionsDefaut();
     var ouvert = !!ouvertes[r.id];
     var f = portions / (r.base || 6);
-    var corps = null;
+    var corps = null, uv = nomsUV(r);
     if (ouvert) {
       corps = h('div', { class: 'corps' },
         r.intro ? h('p', { class: 'discret', text: r.intro }) : null,
         h('h3', { text: 'Ingrédients pour ' + portions + ' personnes' }),
         h('ul', null, (r.ingredients || []).map(function (i) {
           var ii = ingr(i);
-          return h('li', { class: estBase(ii) ? 'discret' : null, text: texteIngr(ii, f) });
+          return h('li', { class: estBase(ii) ? 'discret' : null, text: texteIngr(ii, f) + (!estBase(ii) && chezUV(ii.cle || ii.nom) ? ' 🌱' : '') });
         })),
+        uv.length ? h('p', { class: 'discret', text: '🌱 Chez Uni-Vert (Saint-Gilles) : ' + uv.join(', ') + '. Sur place, on achète la quantité voulue.' }) : null,
         portions !== (r.base || 6) ? h('p', { class: 'discret orange', text: 'Recette prévue pour ' + (r.base || 6) + ' : seuls les ingrédients sont recalculés. Temps de cuisson et quantités dans les étapes : ceux pour ' + (r.base || 6) + '.' }) : null,
         (r.etapes && r.etapes.length) ? [h('h3', { text: 'Étapes' }), h('ol', null, r.etapes.map(function (e) { return h('li', { text: e }); }))] : null,
         (r.notes && r.notes.length) ? h('div', { class: 'notes' }, h('strong', { text: 'À vérifier' }), h('ul', null, r.notes.map(function (n) { return h('li', { text: n }); }))) : null,
@@ -360,6 +379,7 @@
           h('div', { class: 'meta' },
             choix ? h('span', { class: 'tag choisi', text: 'Au menu · ' + portions + ' pers.' }) : null,
             r.appareil ? h('span', { class: 'tag', text: r.appareil }) : null,
+            uv.length ? h('span', { class: 'tag', text: '🌱 Uni-Vert' }) : null,
             r.duree ? h('span', { text: r.duree }) : null,
             r.categorie ? h('span', { text: r.categorie }) : null,
             fav ? h('span', { text: '★' }) : null)),
@@ -429,7 +449,7 @@
         return h('div', { class: 'ligne' + (coche ? ' fait' : '') },
           h('input', { type: 'checkbox', checked: coche, 'aria-label': 'Pris : ' + L.texte,
             onchange: function (e) { if (e.target.checked) poser('coche', L.cle, true); else retirer('coche', L.cle); rendre(); } }),
-          h('span', { class: 'txt' }, h('span', { text: L.texte }), L.pour.length ? h('span', { class: 'pour', text: 'Pour : ' + L.pour.join(' · ') }) : null),
+          h('span', { class: 'txt' }, h('span', { text: L.texte + (!L.perso && chezUV(L.nom) ? ' 🌱' : '') }), L.pour.length ? h('span', { class: 'pour', text: 'Pour : ' + L.pour.join(' · ') }) : null),
           L.perso ? h('button', { type: 'button', class: 'btn petit danger', text: 'Retirer', onclick: function () { retirer('courses', L.perso); retirer('coche', L.cle); rendre(); } })
             : h('button', { type: 'button', class: 'btn petit', text: "J'en ai", onclick: function () { poser('stock', L.nomNorm, { nom: nomCourt(L.nom) }); rendre(); } }));
       })));
@@ -443,6 +463,7 @@
           } }));
       })));
     }
+    if (UV.length && aAcheter.some(function (L) { return !L.perso && chezUV(L.nom); })) v.appendChild(h('p', { class: 'discret', text: '🌱 = produit vu chez Uni-Vert (Saint-Gilles)' + (UVinfo && UVinfo.maj ? ' le ' + UVinfo.maj : '') + '. Sur place, on achète la quantité voulue : inutile d\'arrondir.' }));
     if (res.base) v.appendChild(h('p', { class: 'discret', text: 'Sel, poivre, huile, épices, farine, sucre et bouillon sont considérés comme toujours en stock et ne figurent pas dans la liste.' }));
     v.appendChild(h('div', { class: 'actions' },
       h('button', { type: 'button', class: 'btn', text: 'Partager la liste', onclick: function () { partagerListe(aAcheter); } }),
@@ -593,7 +614,7 @@
     $('btnReglages').addEventListener('click', reglages);
 
     var pIndex = fetch('data/index.json', { cache: 'no-cache' }).then(function (r) { return r.json(); })
-      .then(function (ix) { donnees.index = ix; return chargerSemaine(ix.derniere); }).catch(function () {});
+      .then(function (ix) { donnees.index = ix; return chargerSemaine(ix.derniere); }).then(chargerUV).catch(function () {});
 
     pIndex.then(function () {
       if (DISTANT ? !etat.code : !etat.cuisine) return ecranAccueil();
