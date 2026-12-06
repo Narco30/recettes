@@ -5,7 +5,7 @@
   "cuisines": {
     "nous": {
       "nom": "Notre cuisine",
-      "intro": "14 plats, 2 plats sucré-salé et 2 desserts. Une recette = un seul appareil (Cookéo, Thermomix, air fryer ou four ; la casserole et la poêle ne comptent pas). Sans champignons. Les quantités sont celles de la recette d'origine ; choisissez le nombre de personnes, la liste se recalcule. Sources : 750g, pages lues le 06/12/2026.",
+      "intro": "14 plats, 3 sucré-salé, 1 salade et 2 desserts. Une recette = un seul appareil (Cookéo, Thermomix, air fryer ou four ; la casserole et la poêle ne comptent pas). Sans champignons. Les quantités sont celles de la recette d'origine ; choisissez le nombre de personnes, la liste se recalcule. 🌱 = produit vu chez Uni-Vert. Sources : 750g, pages lues le 06/12/2026.",
       "recettes": [
         {
           "id": "2026-50-n01",
@@ -613,6 +613,76 @@
             "titre": "Crumble aux pommes de grand-mère (750g)",
             "url": "https://www.750g.com/crumble-aux-pommes-r44240.htm",
             "base": "source : 8 personnes"
+          }
+        },
+        {
+          "id": "2026-50-n19",
+          "type": "Salade",
+          "titre": "Salade de mâche, clémentines et magret séché",
+          "appareil": "Four",
+          "duree": "20 min",
+          "categorie": "Salade",
+          "base": 4,
+          "ingredients": [
+            "6 poignées de mâche",
+            "40 g de pignons de pin",
+            "4 clémentines de Corse",
+            "70 g de magret de canard séché",
+            "2 c. à soupe d'huile d'olive",
+            "1 c. à café de vinaigre balsamique",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Laver puis sécher la mâche.",
+            "Retirer le gras des tranches de magret séché.",
+            "Faire dorer les pignons au four à 150 °C.",
+            "Peler les clémentines à vif : couper les extrémités, retirer la peau et la peau blanche, puis prélever les suprêmes au-dessus d'un bol et les égoutter.",
+            "Ajouter au jus récupéré l'huile, le vinaigre, le sel et le poivre.",
+            "Verser la vinaigrette sur la mâche, répartir dans 4 assiettes, ajouter les suprêmes, le magret et les pignons."
+          ],
+          "notes": [
+            "La page la présente en entrée ou en accompagnement : prévoir un féculent ou une protéine pour en faire un repas.",
+            "Durée de cuisson non indiquée sur la page (20 min de préparation)."
+          ],
+          "source": {
+            "titre": "750g : Salade de mâche, clémentines et magret séché",
+            "url": "https://www.750g.com/salade-de-mache-clementines-et-magret-seche-r201592.htm",
+            "base": "4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-n20",
+          "type": "Sucré-salé",
+          "titre": "Patates douces épicées légèrement caramélisées",
+          "appareil": "Poêle",
+          "duree": "25 min",
+          "categorie": "Accompagnement",
+          "base": 4,
+          "ingredients": [
+            "500 g de patates douces",
+            "1 oignon, émincé",
+            "1 poireau, en fines rondelles",
+            "3 c. à soupe d'huile d'olive",
+            "1 c. à café de paprika",
+            "1 c. à café de cannelle",
+            "1 pincée de noix de muscade",
+            "1 c. à soupe de miel",
+            "1 bouquet de persil, ciselé",
+            "Un peu d'amandes effilées",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Nettoyer les patates douces et les couper en dés moyens. Chauffer l'huile dans une sauteuse et faire revenir l'oignon et le poireau jusqu'à ce qu'ils soient translucides. Ajouter les patates douces et les épices, cuire en remuant souvent en gardant les patates fermes (test au couteau).",
+            "Cinq minutes avant la fin, ajouter le miel en remuant pour caraméliser. Servir chaud avec le persil et les amandes effilées dorées."
+          ],
+          "notes": [
+            "Cuisson 15 min après 10 min de préparation. Accompagnement : à servir avec une viande ou un poisson.",
+            "Amandes : quantité non précisée sur la page (« un peu »)."
+          ],
+          "source": {
+            "titre": "750g : Patates douces épicées légèrement caramélisées",
+            "url": "https://www.750g.com/patates-douces-epicees-legerement-caramelisees-r31850.htm",
+            "base": "4 personnes"
           }
         }
       ]
