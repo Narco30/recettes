@@ -1,6 +1,6 @@
 // Mode hors ligne : l'application est gardée en cache ; les recettes et la base sont lues sur le réseau d'abord.
 // Changer VERSION à chaque mise à jour du code pour forcer le rafraîchissement.
-const VERSION = 'recettes-1.0.3';
+const VERSION = 'recettes-1.0.4';
 const ASSETS = ['./', './index.html', './style.css', './app.js', './config.js', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(ASSETS.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
