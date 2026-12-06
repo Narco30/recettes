@@ -1,4 +1,4 @@
-/* Application recettes : deux cuisines, recettes de la semaine, menu, liste de courses, placard.
+/* Application recettes : deux cuisines, recettes de la semaine, menu, liste de courses.
    Les recettes viennent de data/<semaine>.json (publiées chaque semaine).
    Les choix de chaque cuisine sont dans Supabase (ou dans le téléphone en mode local). */
 (function () {
@@ -249,8 +249,10 @@
     return fetch('data/' + id + '.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
       .then(function (s) { donnees.semaine = s; });
   }
-  function recettesSemaine() {
-    var s = donnees.semaine, c = s && s.cuisines && s.cuisines[etat.cuisine];
+  var ETIQ = { nous: 'Sophie', papymamie: 'Papy Mamie' };
+  var vueCuisine = null;
+  function recettesSemaine(cuisine) {
+    var s = donnees.semaine, c = s && s.cuisines && s.cuisines[cuisine || etat.cuisine];
     return (c && c.recettes) || [];
   }
   function portionsDefaut() { return el('reglage', 'portions') || 6; }
@@ -316,12 +318,12 @@
     $('nbMenu').textContent = nbChoix ? '(' + nbChoix + ')' : '';
     var nbC = calculerCourses().lignes.filter(function (L) { return !L.stock && !el('coche', L.cle); }).length;
     $('nbCourses').textContent = nbC ? '(' + nbC + ')' : '';
-    $('titre').textContent = vue === 'recettes' && donnees.semaine ? donnees.semaine.titre : { recettes: 'Recettes', menu: 'Notre menu', courses: 'Liste de courses', placard: 'Le placard', mes: 'Mes recettes' }[vue];
+    $('titre').textContent = vue === 'recettes' && donnees.semaine ? donnees.semaine.titre : { recettes: 'Recettes', menu: 'Notre menu', courses: 'Liste de courses', mes: 'Mes recettes' }[vue];
     $('sousTitre').textContent = etat.nomCuisine + (vue === 'recettes' && donnees.semaine ? ' · ' + donnees.semaine.periode : '');
     Array.prototype.forEach.call(document.querySelectorAll('.onglets button'), function (b) {
       if (b.dataset.vue === vue) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
     });
-    ({ recettes: vueRecettes, menu: vueMenu, courses: vueCourses, placard: vuePlacard, mes: vueMes })[vue](v);
+    ({ recettes: vueRecettes, menu: vueMenu, courses: vueCourses, mes: vueMes })[vue](v);
   }
 
   function pas(valeur, surChange) {
@@ -379,6 +381,7 @@
           h('div', { class: 'meta' },
             choix ? h('span', { class: 'tag choisi', text: 'Au menu · ' + portions + ' pers.' }) : null,
             r.appareil ? h('span', { class: 'tag', text: r.appareil }) : null,
+            opts.autre ? h('span', { class: 'tag', text: 'Cuisine de ' + opts.autre }) : null,
             uv.length ? h('span', { class: 'tag', text: '🌱 Uni-Vert' }) : null,
             r.duree ? h('span', { text: r.duree }) : null,
             r.categorie ? h('span', { text: r.categorie }) : null,
@@ -388,10 +391,16 @@
   }
 
   function vueRecettes(v) {
-    var liste = recettesSemaine();
     if (!donnees.semaine) { v.appendChild(h('p', { class: 'vide', text: 'Recettes indisponibles : vérifiez la connexion.' })); return; }
-    var c = donnees.semaine.cuisines[etat.cuisine] || {};
-    if (c.intro) v.appendChild(h('p', { class: 'discret', text: c.intro }));
+    var cles = Object.keys(ETIQ).filter(function (k) { return donnees.semaine.cuisines[k]; });
+    var cle = cles.indexOf(vueCuisine) >= 0 ? vueCuisine : etat.cuisine;
+    var liste = recettesSemaine(cle);
+    if (cles.length > 1) {
+      v.appendChild(h('div', { class: 'bascule', role: 'group', 'aria-label': 'Recettes de' }, cles.map(function (k) {
+        return h('button', { type: 'button', class: 'btn', 'aria-pressed': k === cle ? 'true' : 'false', text: ETIQ[k],
+          onclick: function () { vueCuisine = k; filtre = 'toutes'; rendre(); } });
+      })));
+    }
     var cats = [];
     liste.forEach(function (r) { if (r.type && cats.indexOf(r.type) < 0) cats.push(r.type); });
     if (cats.length > 1) {
@@ -403,7 +412,7 @@
     if (!liste.length) v.appendChild(h('p', { class: 'vide', text: 'Pas encore de recettes pour cette cuisine cette semaine.' }));
     liste.forEach(function (r, i) {
       if (filtre !== 'toutes' && r.type !== filtre) return;
-      v.appendChild(carte(r, { num: String(i + 1).padStart(2, '0') }));
+      v.appendChild(carte(r, { num: String(i + 1).padStart(2, '0'), autre: cle !== etat.cuisine ? ETIQ[cle] : null }));
     });
     var sem = (donnees.index && donnees.index.semaines) || [];
     if (sem.length > 1) {
@@ -439,23 +448,35 @@
       h('button', { class: 'btn plein', type: 'submit', text: 'Ajouter' })));
     var aAcheter = lignes.filter(function (L) { return !L.stock; }), stock = lignes.filter(function (L) { return L.stock; });
     if (!lignes.length) { v.appendChild(h('p', { class: 'vide', text: 'La liste est vide. Choisissez des recettes ou ajoutez un article.' })); return; }
-    RAYONS.forEach(function (ray) {
-      var ls = aAcheter.filter(function (L) { return (RAYONS.indexOf(L.rayon) >= 0 ? L.rayon : 'Autres') === ray; });
-      if (!ls.length) return;
-      ls.sort(function (a, b) { return a.texte.localeCompare(b.texte, 'fr'); });
-      v.appendChild(h('h3', { text: ray }));
-      v.appendChild(h('div', { class: 'encart' }, ls.map(function (L) {
-        var coche = !!el('coche', L.cle);
-        return h('div', { class: 'ligne' + (coche ? ' fait' : '') },
-          h('input', { type: 'checkbox', checked: coche, 'aria-label': 'Pris : ' + L.texte,
-            onchange: function (e) { if (e.target.checked) poser('coche', L.cle, true); else retirer('coche', L.cle); rendre(); } }),
-          h('span', { class: 'txt' }, h('span', { text: L.texte + (!L.perso && chezUV(L.nom) ? ' 🌱' : '') }), L.pour.length ? h('span', { class: 'pour', text: 'Pour : ' + L.pour.join(' · ') }) : null),
-          L.perso ? h('button', { type: 'button', class: 'btn petit danger', text: 'Retirer', onclick: function () { retirer('courses', L.perso); retirer('coche', L.cle); rendre(); } })
-            : h('button', { type: 'button', class: 'btn petit', text: "J'en ai", onclick: function () { poser('stock', L.nomNorm, { nom: nomCourt(L.nom) }); rendre(); } }));
-      })));
+    var PANIERS = [
+      { id: 'uv', titre: '🌱 Panier Uni-Vert', vide: 'Rien à acheter chez Uni-Vert pour l\'instant.' },
+      { id: 'classique', titre: '🛒 Panier classique (Intermarché, Leclerc Drive…)', vide: 'Rien dans le panier classique.' }
+    ];
+    PANIERS.forEach(function (pn) {
+      var duPanier = aAcheter.filter(function (L) { return panierDe(L) === pn.id; });
+      v.appendChild(h('h2', { text: pn.titre + ' (' + duPanier.length + ')' }));
+      if (!duPanier.length) { v.appendChild(h('p', { class: 'discret', text: pn.vide })); return; }
+      RAYONS.forEach(function (ray) {
+        var ls = duPanier.filter(function (L) { return (RAYONS.indexOf(L.rayon) >= 0 ? L.rayon : 'Autres') === ray; });
+        if (!ls.length) return;
+        ls.sort(function (a, b) { return a.texte.localeCompare(b.texte, 'fr'); });
+        v.appendChild(h('h3', { text: ray }));
+        v.appendChild(h('div', { class: 'encart' }, ls.map(function (L) {
+          var coche = !!el('coche', L.cle);
+          return h('div', { class: 'ligne' + (coche ? ' fait' : '') },
+            h('input', { type: 'checkbox', checked: coche, 'aria-label': 'Pris : ' + L.texte,
+              onchange: function (e) { if (e.target.checked) poser('coche', L.cle, true); else retirer('coche', L.cle); rendre(); } }),
+            h('span', { class: 'txt' }, h('span', { text: L.texte }), L.pour.length ? h('span', { class: 'pour', text: 'Pour : ' + L.pour.join(' · ') }) : null),
+            h('button', { type: 'button', class: 'btn petit', text: pn.id === 'uv' ? '→ Classique' : '→ Uni-Vert',
+              'aria-label': 'Déplacer ' + L.texte + (pn.id === 'uv' ? ' vers le panier classique' : ' vers le panier Uni-Vert'),
+              onclick: function () { poser('reglage', 'panier|' + L.cle, pn.id === 'uv' ? 'classique' : 'uv'); rendre(); } }),
+            L.perso ? h('button', { type: 'button', class: 'btn petit danger', text: 'Retirer', onclick: function () { retirer('courses', L.perso); retirer('coche', L.cle); rendre(); } })
+              : h('button', { type: 'button', class: 'btn petit', text: "J'en ai", onclick: function () { poser('stock', L.nomNorm, { nom: nomCourt(L.nom) }); rendre(); } }));
+        })));
+      });
     });
     if (stock.length) {
-      v.appendChild(h('h3', { text: 'Déjà dans le placard (' + stock.length + ')' }));
+      v.appendChild(h('h3', { text: 'Déjà à la maison (' + stock.length + ')' }));
       v.appendChild(h('div', { class: 'encart' }, stock.map(function (L) {
         return h('div', { class: 'ligne fait' }, h('span', { class: 'txt' }, h('span', { text: L.texte }), h('span', { class: 'pour', text: 'Pour : ' + L.pour.join(' · ') })),
           h('button', { type: 'button', class: 'btn petit', text: "Je n'en ai plus", onclick: function () {
@@ -463,46 +484,34 @@
           } }));
       })));
     }
-    if (UV.length && aAcheter.some(function (L) { return !L.perso && chezUV(L.nom); })) v.appendChild(h('p', { class: 'discret', text: '🌱 = produit vu chez Uni-Vert (Saint-Gilles)' + (UVinfo && UVinfo.maj ? ' le ' + UVinfo.maj : '') + '. Sur place, on achète la quantité voulue : inutile d\'arrondir.' }));
+    if (UV.length) v.appendChild(h('p', { class: 'discret', text: 'Le panier Uni-Vert reprend les produits vus sur leur page publique' + (UVinfo && UVinfo.maj ? ' le ' + UVinfo.maj : '') + ' (liste partielle : « → Uni-Vert » ou « → Classique » corrige un article). Chez Uni-Vert, on achète la quantité voulue : inutile d\'arrondir.' }));
     if (res.base) v.appendChild(h('p', { class: 'discret', text: 'Sel, poivre, huile, épices, farine, sucre et bouillon sont considérés comme toujours en stock et ne figurent pas dans la liste.' }));
     v.appendChild(h('div', { class: 'actions' },
       h('button', { type: 'button', class: 'btn', text: 'Partager la liste', onclick: function () { partagerListe(aAcheter); } }),
-      h('button', { type: 'button', class: 'btn plein', text: 'Courses terminées', onclick: function () {
-        if (!confirm('Courses terminées : les recettes choisies passent en « courses faites », les articles ajoutés et les coches sont effacés. Continuer ?')) return;
+      h('button', { type: 'button', class: 'btn plein', text: 'Vider le panier', onclick: function () {
+        if (!confirm('Vider le panier : les articles ajoutés et les coches sont effacés, et les recettes du menu passent en « courses faites ». Continuer ?')) return;
         lireEl('choix').forEach(function (c) { if (c.valeur && !c.valeur.achete) { var x = c.valeur; x.achete = true; poser('choix', c.cle, x); } });
         lireEl('courses').forEach(function (c) { retirer('courses', c.cle); });
         lireEl('coche').forEach(function (c) { retirer('coche', c.cle); });
+        lireEl('reglage').forEach(function (c) { if (String(c.cle).indexOf('panier|') === 0) retirer('reglage', c.cle); });
         rendre();
       } })));
   }
+  // Panier d'un article : choix manuel, sinon Uni-Vert si le produit y a été vu.
+  function panierDe(L) {
+    var m = el('reglage', 'panier|' + L.cle);
+    if (m === 'uv' || m === 'classique') return m;
+    return !L.perso && chezUV(L.nom) ? 'uv' : 'classique';
+  }
   function partagerListe(lignes) {
-    var txt = 'Liste de courses\n' + lignes.filter(function (L) { return !el('coche', L.cle); }).map(function (L) { return '- ' + L.texte; }).join('\n');
+    var reste = lignes.filter(function (L) { return !el('coche', L.cle); });
+    function bloc(titre, id) {
+      var ls = reste.filter(function (L) { return panierDe(L) === id; });
+      return ls.length ? titre + '\n' + ls.map(function (L) { return '- ' + L.texte; }).join('\n') : '';
+    }
+    var txt = [bloc('Uni-Vert', 'uv'), bloc('Panier classique', 'classique')].filter(Boolean).join('\n\n');
     if (navigator.share) navigator.share({ text: txt }).catch(function () {});
     else if (navigator.clipboard) navigator.clipboard.writeText(txt).then(function () { alert('Liste copiée.'); });
-  }
-
-  function vuePlacard(v) {
-    v.appendChild(h('p', { class: 'discret', text: 'Ce que vous avez déjà : ces ingrédients sont retirés de la liste de courses. Pas de quantités : « j\'ai des oignons » suffit.' }));
-    v.appendChild(h('form', { class: 'saisie', onsubmit: function (e) {
-      e.preventDefault(); var t = e.target.elements.ing.value.trim(); if (!t) return;
-      poser('stock', cleNom(t), { nom: cap(t) }); rendre();
-    } }, h('input', { name: 'ing', placeholder: 'Ex : oignons, riz, crème…', autocomplete: 'off', 'aria-label': 'Ingrédient en stock' }),
-      h('button', { class: 'btn plein', type: 'submit', text: 'Ajouter' })));
-    var st = lireEl('stock').sort(function (a, b) { return (a.valeur.nom || '').localeCompare(b.valeur.nom || '', 'fr'); });
-    if (!st.length) v.appendChild(h('p', { class: 'vide', text: 'Le placard est vide.' }));
-    else v.appendChild(h('div', { class: 'puces' }, st.map(function (s) {
-      return h('span', { class: 'puce' }, s.valeur.nom, h('button', { type: 'button', 'aria-label': 'Retirer ' + s.valeur.nom, text: '✕', onclick: function () { retirer('stock', s.cle); rendre(); } }));
-    })));
-    // Suggestions : ingrédients des recettes choisies, pas encore dans le placard.
-    var sug = calculerCourses().lignes.filter(function (L) { return !L.perso && !L.stock; });
-    if (sug.length) {
-      v.appendChild(h('h3', { text: 'Dans votre menu, avez-vous déjà…' }));
-      v.appendChild(h('div', { class: 'puces' }, sug.map(function (L) {
-        return h('button', { type: 'button', class: 'btn petit', text: '+ ' + nomCourt(L.nom), onclick: function () { poser('stock', L.nomNorm, { nom: nomCourt(L.nom) }); rendre(); } });
-      })));
-    }
-    v.appendChild(h('h3', { text: 'Toujours en stock (jamais dans la liste)' }));
-    v.appendChild(h('p', { class: 'discret', text: 'Sel, poivre, huiles, eau, épices et herbes séchées, bouillon en cube, sucre, farine, maïzena, levure, vinaigre, moutarde, chapelure.' }));
   }
 
   function vueMes(v) {
