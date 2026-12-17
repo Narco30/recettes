@@ -354,7 +354,7 @@
             h('li', { text: 'Protéines ≈ ' + nu.prot + ' g · Lipides ≈ ' + nu.lip + ' g' }),
             h('li', { text: 'Glucides ≈ ' + nu.gluc + ' g (dont sucres ≈ ' + nu.sucres + ' g) · Fibres ≈ ' + nu.fib + ' g' }),
             nu.repere ? h('li', { text: 'Repère glucides : ' + nu.repere }) : null),
-          h('p', { class: 'discret', text: 'Calculé d\'après la table Ciqual (Anses) et les quantités de la recette ; valeurs approximatives, hors accompagnement non prévu à la recette.' })) : null,
+          h('p', { class: 'discret', text: 'Calculé d\'après la table Ciqual (Anses, copie non officielle) et les quantités de la recette ; valeurs approximatives, hors accompagnement non prévu à la recette.' })) : null,
         uv.length ? h('p', { class: 'discret', text: '🌱 Chez Uni-Vert (Saint-Gilles) : ' + uv.join(', ') + '. Sur place, on achète la quantité voulue.' }) : null,
         portions !== (r.base || 6) ? h('p', { class: 'discret orange', text: 'Recette prévue pour ' + (r.base || 6) + ' : seuls les ingrédients sont recalculés. Temps de cuisson et quantités dans les étapes : ceux pour ' + (r.base || 6) + '.' }) : null,
         (r.etapes && r.etapes.length) ? [h('h3', { text: 'Étapes' }), h('ol', null, r.etapes.map(function (e) { return h('li', { text: e }); }))] : null,
