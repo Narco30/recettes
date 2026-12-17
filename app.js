@@ -249,13 +249,13 @@
     return fetch('data/' + id + '.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
       .then(function (s) { donnees.semaine = s; });
   }
-  var ETIQ = { nous: 'Sophie', papymamie: 'Papy Mamie' };
+  var ETIQ = { nous: 'Sophie', papymamie: 'Papy Mamie', christian: 'Christian' };
   var vueCuisine = null;
   function recettesSemaine(cuisine) {
     var s = donnees.semaine, c = s && s.cuisines && s.cuisines[cuisine || etat.cuisine];
     return (c && c.recettes) || [];
   }
-  function portionsDefaut() { return el('reglage', 'portions') || 6; }
+  function portionsDefaut() { return el('reglage', 'portions') || (etat.cuisine === 'christian' ? 2 : 6); }
   function toutesRecettesConnues() {
     var m = {};
     recettesSemaine().forEach(function (r) { m[r.id] = r; });
