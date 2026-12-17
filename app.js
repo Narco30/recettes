@@ -339,7 +339,7 @@
     var portions = (choix && choix.portions) || portionsVues[r.id] || portionsDefaut();
     var ouvert = !!ouvertes[r.id];
     var f = portions / (r.base || 6);
-    var corps = null, uv = nomsUV(r);
+    var corps = null, uv = nomsUV(r), nu = r.nutrition && r.nutrition.kcal != null ? r.nutrition : null;
     if (ouvert) {
       corps = h('div', { class: 'corps' },
         r.intro ? h('p', { class: 'discret', text: r.intro }) : null,
@@ -348,6 +348,13 @@
           var ii = ingr(i);
           return h('li', { class: estBase(ii) ? 'discret' : null, text: texteIngr(ii, f) + (!estBase(ii) && chezUV(ii.cle || ii.nom) ? ' 🌱' : '') });
         })),
+        nu ? h('div', { class: 'notes' }, h('strong', { text: 'Par personne (estimation)' }),
+          h('ul', null,
+            h('li', { text: '≈ ' + nu.kcal + ' kcal' }),
+            h('li', { text: 'Protéines ≈ ' + nu.prot + ' g · Lipides ≈ ' + nu.lip + ' g' }),
+            h('li', { text: 'Glucides ≈ ' + nu.gluc + ' g (dont sucres ≈ ' + nu.sucres + ' g) · Fibres ≈ ' + nu.fib + ' g' }),
+            nu.repere ? h('li', { text: 'Repère glucides : ' + nu.repere }) : null),
+          h('p', { class: 'discret', text: 'Calculé d\'après la table Ciqual (Anses) et les quantités de la recette ; valeurs approximatives, hors accompagnement non prévu à la recette.' })) : null,
         uv.length ? h('p', { class: 'discret', text: '🌱 Chez Uni-Vert (Saint-Gilles) : ' + uv.join(', ') + '. Sur place, on achète la quantité voulue.' }) : null,
         portions !== (r.base || 6) ? h('p', { class: 'discret orange', text: 'Recette prévue pour ' + (r.base || 6) + ' : seuls les ingrédients sont recalculés. Temps de cuisson et quantités dans les étapes : ceux pour ' + (r.base || 6) + '.' }) : null,
         (r.etapes && r.etapes.length) ? [h('h3', { text: 'Étapes' }), h('ol', null, r.etapes.map(function (e) { return h('li', { text: e }); }))] : null,
@@ -383,6 +390,7 @@
             r.appareil ? h('span', { class: 'tag', text: r.appareil }) : null,
             opts.autre ? h('span', { class: 'tag', text: 'Cuisine de ' + opts.autre }) : null,
             uv.length ? h('span', { class: 'tag', text: '🌱 Uni-Vert' }) : null,
+            nu ? h('span', { text: '≈ ' + nu.kcal + ' kcal · ' + nu.prot + ' g prot.' + (nu.repere ? ' · glucides ' + nu.repere : '') }) : null,
             r.duree ? h('span', { text: r.duree }) : null,
             r.categorie ? h('span', { text: r.categorie }) : null,
             fav ? h('span', { text: '★' }) : null)),
