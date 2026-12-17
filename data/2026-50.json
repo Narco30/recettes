@@ -1804,6 +1804,702 @@
           }
         }
       ]
+    },
+    "christian": {
+      "nom": "Christian",
+      "intro": "19 recettes traditionnelles au four, à la poêle ou en cocotte : poissons, viandes en sauce, plats végétariens sans soja, deux idées d'Asie douces et deux desserts. Sources : 750g et Ptitchef, pages lues le 17/12/2026.",
+      "recettes": [
+        {
+          "id": "2026-50-c01",
+          "type": "Poisson",
+          "titre": "Lieu noir à la tomate, au citron et au cumin",
+          "appareil": "Poêle",
+          "duree": "35 min",
+          "categorie": "Poisson",
+          "base": 2,
+          "ingredients": [
+            "2 pavés de lieu noir",
+            "350 g de pulpe de tomates",
+            {
+              "t": "0,5 citron",
+              "e": false
+            },
+            "1 c. à café de cumin",
+            "Quelques brins de persil",
+            "Huile d'olive, un filet",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Couper le citron en tranches épaisses et les faire revenir 30 secondes de chaque côté à feu vif.",
+            "Ajouter la pulpe de tomate, le cumin, un filet d'huile d'olive, sel et poivre ; laisser mijoter à découvert 15 min à feu moyen.",
+            "Couper chaque pavé en 4, saler, poivrer, les poser dans la sauce, couvrir et cuire 10 min.",
+            "Servir avec le persil haché."
+          ],
+          "notes": [
+            "Recette prévue pour 2 personnes (15 + 10 min de cuisson).",
+            "La page propose du riz ou des pommes de terre vapeur : à remplacer par une poêlée de légumes ou des lentilles (adaptation, pas sur la page).",
+            "Quantité d'huile d'olive non précisée."
+          ],
+          "source": {
+            "titre": "Ptitchef : Lieu noir à la tomate, au citron et au cumin",
+            "url": "https://www.ptitchef.com/recettes/plat/lieu-noir-a-la-tomate-au-citron-et-au-cumin-le-recette-saine-et-facile-fid-1578959",
+            "base": "2 personnes"
+          }
+        },
+        {
+          "id": "2026-50-c02",
+          "type": "Poisson",
+          "titre": "Truite au four, thym et huile d'olive",
+          "appareil": "Four",
+          "duree": "25 min",
+          "categorie": "Poisson",
+          "base": 2,
+          "ingredients": [
+            "2 truites, évidées et écaillées",
+            "2 c. à soupe de thym",
+            "10 c. à soupe d'huile d'olive",
+            "3 tranches de citron",
+            "Quelques feuilles de laurier",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Mélanger le thym avec 1 à 2 c. à soupe d'huile, sel et poivre ; en glisser une partie dans les truites, posées dans un plat.",
+            "Ajouter à l'intérieur les tranches de citron coupées en deux et le laurier.",
+            "Verser le reste de l'huile sur les poissons.",
+            "Cuire 15 min à 200 °C."
+          ],
+          "notes": [
+            "La page indique 10 c. à soupe d'huile d'olive, ce qui est beaucoup ; un commentaire de la page en met moins.",
+            "Chaleur tournante d'après la page. Accompagnement suggéré : légumes vapeur ou salade verte."
+          ],
+          "source": {
+            "titre": "Ptitchef : Truite au four, thym et huile d'olive",
+            "url": "https://www.ptitchef.com/recettes/plat/truite-au-four-thym-et-huile-d-olive-fid-1570910",
+            "base": "2 personnes"
+          }
+        },
+        {
+          "id": "2026-50-c03",
+          "type": "Poisson",
+          "titre": "Cabillaud aux courgettes citronnées",
+          "appareil": "Poêle",
+          "duree": "35 min",
+          "categorie": "Poisson",
+          "base": 2,
+          "ingredients": [
+            "400 g de cabillaud",
+            "500 g de courgettes",
+            "2 échalotes",
+            "1 citron jaune",
+            {
+              "t": "0,5 bouquet de persil",
+              "e": false
+            },
+            "Huile d'olive, un peu",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Couper les courgettes en gros morceaux, hacher échalotes et persil, presser le citron, couper le cabillaud en gros morceaux.",
+            "Faire suer les échalotes dans un peu d'huile dans une grande poêle, ajouter les courgettes, saler, poivrer et laisser mijoter 10 min à couvert.",
+            "Ajouter le cabillaud, le jus de citron et le persil, mélanger délicatement et mijoter 5 min à découvert.",
+            "Servir aussitôt."
+          ],
+          "notes": [
+            "Les courgettes ne sont pas de saison en décembre : à voir selon le marché.",
+            "La page suggère une sauce aïoli à côté. Quantité d'huile d'olive non précisée."
+          ],
+          "source": {
+            "titre": "Ptitchef : Cabillaud aux courgettes citronnées",
+            "url": "https://www.ptitchef.com/recettes/plat/cabillaud-aux-courgettes-citronnees-fid-1569921",
+            "base": "2 personnes"
+          }
+        },
+        {
+          "id": "2026-50-c04",
+          "type": "Poisson",
+          "titre": "Filet de merlu au chou et aux deux citrons",
+          "appareil": "Cocotte",
+          "duree": "55 min",
+          "categorie": "Poisson",
+          "base": 4,
+          "ingredients": [
+            "1 beau chou vert frisé",
+            "1 citron confit au sel",
+            "1 gros citron",
+            "1 gousse d'ail",
+            "4 dos de merlu",
+            "20 cl d'eau",
+            "Huile d'olive, un filet",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Dessaler le citron confit 10 min dans l'eau froide (3 changements d'eau), égoutter. Blanchir le chou 5 min dans l'eau bouillante salée, égoutter, couper en lamelles. Écraser l'ail.",
+            "Presser le citron frais. Dans une cocotte, mettre l'huile, le chou, l'ail, poivrer, ajouter le citron confit en morceaux, le jus, du sel, du poivre et 20 cl d'eau. Couvrir et laisser mijoter 40 min à feu doux.",
+            "Saler et poivrer les dos de merlu, les cuire 8 min à la vapeur.",
+            "Servir le chou avec sa sauce réduite et le poisson."
+          ],
+          "notes": [
+            "La page ne dit pas avec quel appareil faire la cuisson vapeur du merlu (panier vapeur ou passoire au-dessus d'une casserole : à vous de voir).",
+            "Quantité d'huile d'olive non précisée."
+          ],
+          "source": {
+            "titre": "Ptitchef : Filet de merlu au chou et 2 citrons",
+            "url": "https://www.ptitchef.com/recettes/plat/filet-de-merlu-au-chou-et-2-citrons-fid-1375359",
+            "base": "4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-c05",
+          "type": "Poisson",
+          "titre": "Poireaux à l'étuvée et lieu noir",
+          "appareil": "Poêle",
+          "duree": "45 min",
+          "categorie": "Poisson",
+          "base": 6,
+          "ingredients": [
+            "750 g de poireaux",
+            "2 oignons",
+            "2 citrons",
+            "2 brins de persil",
+            "600 g de lieu noir",
+            "1 c. à soupe d'huile de tournesol",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Faire revenir les oignons émincés dans l'huile. Garder le vert des poireaux de côté (pour une soupe).",
+            "Fendre le blanc des poireaux en 4, bien laver, couper en petits morceaux, les ajouter dans la poêle et cuire 5 min à feu moyen en remuant.",
+            "Poser 4 parts de lieu noir dessus, couvrir, baisser le feu et cuire 20 min.",
+            "Servir avec le jus de citron et le persil ciselé."
+          ],
+          "notes": [
+            "Recette prévue pour 6 personnes (600 g de lieu) : l'appli recalcule les ingrédients.",
+            "La page sert le plat avec du riz : à remplacer par du quinoa ou des lentilles (adaptation, pas sur la page)."
+          ],
+          "source": {
+            "titre": "Ptitchef : Poireaux à l'étuvée et lieu noir",
+            "url": "https://www.ptitchef.com/recettes/plat/poireaux-a-l-etuvee-et-lieu-noir-fid-178873",
+            "base": "6 personnes"
+          }
+        },
+        {
+          "id": "2026-50-c06",
+          "type": "Poisson",
+          "titre": "Dorade mijotée au lait de coco",
+          "appareil": "Poêle",
+          "duree": "1 h 20 (dont 30 min de repos)",
+          "categorie": "Poisson",
+          "base": 4,
+          "ingredients": [
+            "400 g de dorade",
+            "2 tomates",
+            "1 poivron vert",
+            "2 oignons",
+            "2 citrons verts",
+            "40 cl de lait de coco",
+            "10 cl d'eau",
+            "1 pincée de safran",
+            "4 c. à soupe d'huile d'olive",
+            "5 g de coriandre fraîche",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Arroser la dorade du jus des citrons verts, saler, poivrer et laisser 30 min au frais.",
+            "Couper tomates et poivron en petits morceaux, éplucher et couper les oignons.",
+            "Saisir le poisson 2 min de chaque côté à feu vif dans la moitié de l'huile, dans une sauteuse ; réserver.",
+            "Dans la même sauteuse, avec le reste d'huile, faire revenir les oignons 3 min, puis le poivron et les tomates 3 min.",
+            "Ajouter le lait de coco, l'eau et le safran, remuer 2 à 3 min, ajouter la coriandre ciselée.",
+            "Remettre le poisson, mijoter 15 à 20 min, ajouter la marinade au citron et cuire 5 min de plus."
+          ],
+          "notes": [
+            "La liste dit « safran (ou riz or) » et l'étape parle de « riz or » : à vérifier.",
+            "Des commentaires de la page disent que 20 min de mijotage dessèchent le poisson : réduire si besoin.",
+            "Le lait de coco est riche en matières grasses. La page sert le plat avec du riz ou des pommes de terre."
+          ],
+          "source": {
+            "titre": "Ptitchef : Dorade mijotée au lait de coco",
+            "url": "https://www.ptitchef.com/recettes/plat/dorade-mijotee-au-lait-coco-le-plat-de-poisson-que-vous-allez-adorer-fid-1579682",
+            "base": "4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-c07",
+          "type": "Viande en sauce",
+          "titre": "Blanquette de veau",
+          "appareil": "Casserole",
+          "duree": "3 h 10",
+          "categorie": "Viande en sauce",
+          "base": 6,
+          "ingredients": [
+            "1 kg de veau à blanquette",
+            "2 carottes",
+            "1 gros oignon",
+            "1 poireau",
+            "3 clous de girofle",
+            "3 jaunes d'œuf",
+            "1 petit pot de crème liquide entière",
+            {
+              "t": "0,5 citron",
+              "e": false
+            },
+            "Roux blanc, quantité non précisée",
+            "Laurier, thym, noix de muscade, poivre",
+            "Sel"
+          ],
+          "etapes": [
+            "Rincer la viande, la mettre dans une casserole d'eau froide et porter à ébullition.",
+            "Ajouter poireau, carottes et oignon piqué de clous de girofle, le thym, le laurier, la muscade et le poivre.",
+            "Cuire environ 2 h 30, puis passer au chinois : garder la viande et la garniture, récupérer le bouillon.",
+            "Remettre le bouillon avec le roux blanc et porter à ébullition.",
+            "Battre les jaunes avec un peu de bouillon, ajouter la crème et le jus de citron, puis remettre la viande et quelques légumes dans la sauce."
+          ],
+          "notes": [
+            "Recette prévue pour 6 personnes.",
+            "Quantités du roux, de l'eau et du sel absentes de la page. La page suggère du riz : un autre accompagnement (légumes) est possible."
+          ],
+          "source": {
+            "titre": "750g : Blanquette de veau",
+            "url": "https://www.750g.com/blanquette-de-veau-r98483.htm",
+            "base": "6 personnes"
+          }
+        },
+        {
+          "id": "2026-50-c08",
+          "type": "Viande en sauce",
+          "titre": "Bœuf bourguignon traditionnel",
+          "appareil": "Cocotte",
+          "duree": "2 h 55 (+ marinade 12 à 24 h)",
+          "categorie": "Viande en sauce",
+          "base": 4,
+          "ingredients": [
+            "1 kg de bœuf à braiser",
+            "150 g de lardons fumés",
+            "4 carottes",
+            "1 oignon",
+            "1 gousse d'ail",
+            "1 orange, le zeste",
+            "1 branche de thym",
+            "1 feuille de laurier",
+            "1 bouteille de vin rouge",
+            "Farine, 1 cuillère (à vérifier)",
+            "Clou de girofle, quantité non précisée",
+            "Huile d'olive, un filet",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "La veille : mettre la viande en gros morceaux dans un saladier avec les carottes en rondelles, l'oignon en lamelles, les herbes, les épices, l'ail et le zeste d'orange. Couvrir de vin rouge, filmer, réfrigérer 12 à 24 h.",
+            "Le lendemain, égoutter viande et garniture en gardant le vin.",
+            "Dans une cocotte, colorer la viande dans un filet d'huile, ajouter lardons et garniture, faire revenir 5 min.",
+            "Ajouter la farine, cuire 2 à 3 min, verser le vin de marinade, porter à ébullition et mijoter 5 min.",
+            "Couvrir et cuire 2 h à 2 h 30 à feu moyen."
+          ],
+          "notes": [
+            "La page écrit « 1 farine » sans unité : une cuillère à soupe probablement.",
+            "La page suggère purée, pâtes, riz ou polenta ; des haricots verts ou des épinards sont aussi cités."
+          ],
+          "source": {
+            "titre": "750g : Bœuf bourguignon traditionnel et classique",
+            "url": "https://www.750g.com/boeuf-bourguignon-traditionnel-r204045.htm",
+            "base": "4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-c09",
+          "type": "Viande en sauce",
+          "titre": "Lapin à la moutarde de grand-mère",
+          "appareil": "Cocotte",
+          "duree": "1 h 20",
+          "categorie": "Viande en sauce",
+          "base": 6,
+          "ingredients": [
+            "1 lapin",
+            "200 g de champignons frais",
+            "2 oignons",
+            "3 c. à soupe de moutarde",
+            "20 g de beurre",
+            {
+              "t": "0,5 cube de bouillon dégraissé",
+              "e": false
+            },
+            "20 cl d'eau",
+            "1 c. à soupe de crème fraîche épaisse",
+            "1 branche de thym",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Faire fondre le beurre dans la cocotte et y faire revenir les morceaux de lapin.",
+            "Ajouter les oignons émincés et les champignons en lamelles.",
+            "Délayer le demi-cube de bouillon dans l'eau, verser, ajouter la moutarde et le thym, couvrir et cuire environ 40 min.",
+            "Vers la fin, ajouter la crème, saler, poivrer, retirer le thym."
+          ],
+          "notes": [
+            "La fiche annonce 50 min de cuisson, les étapes disent environ 40 min.",
+            "Recette prévue pour 6 personnes. La page suggère des tagliatelles de courgettes ou des pâtes fraîches."
+          ],
+          "source": {
+            "titre": "750g : Lapin à la moutarde de grand-mère",
+            "url": "https://www.750g.com/lapin-a-la-moutarde-r58187.htm",
+            "base": "6 personnes"
+          }
+        },
+        {
+          "id": "2026-50-c10",
+          "type": "Viande en sauce",
+          "titre": "Jarret de porc aux lentilles",
+          "appareil": "Cocotte",
+          "duree": "2 h 40",
+          "categorie": "Viande en sauce",
+          "base": 4,
+          "ingredients": [
+            "1 jarret de porc",
+            "400 g de lentilles",
+            "1 carotte",
+            "1 oignon",
+            "3 gousses d'ail",
+            "6 branches de persil plat",
+            "2 branches de laurier",
+            "1 branche de thym",
+            "2 clous de girofle",
+            "5 cl d'huile d'olive",
+            "Sel"
+          ],
+          "etapes": [
+            "Mettre le jarret dans une casserole, couvrir d'eau, porter à ébullition puis cuire à frémissement 1 h 30.",
+            "Dans une cocotte, faire revenir l'oignon et la carotte dans l'huile d'olive, ajouter le jarret cuit et le faire revenir une dizaine de minutes.",
+            "Ajouter les lentilles et le liquide de cuisson du jarret, l'ail, les clous de girofle et les herbes.",
+            "Cuire 40 min à couvert, ajouter le persil et servir."
+          ],
+          "notes": [
+            "Quantité de liquide de cuisson non précisée sur la page : couvrir les lentilles."
+          ],
+          "source": {
+            "titre": "750g : Jarret de porc aux lentilles",
+            "url": "https://www.750g.com/jarret-de-porc-aux-lentilles-r14062.htm",
+            "base": "4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-c11",
+          "type": "Viande en sauce",
+          "titre": "Cuisses de canard au cidre",
+          "appareil": "Cocotte",
+          "duree": "1 h 45",
+          "categorie": "Viande en sauce",
+          "base": 6,
+          "ingredients": [
+            "6 cuisses de canard",
+            "75 cl de cidre doux",
+            "50 cl de bouillon de volaille",
+            "50 cl de crème fraîche",
+            "3 pommes granny smith",
+            "100 g d'échalotes",
+            "50 g de beurre",
+            "25 g de sucre en poudre",
+            "Sel, poivre du moulin"
+          ],
+          "etapes": [
+            "Beurrer le fond de la cocotte, le couvrir d'échalotes, poser les cuisses.",
+            "Mouiller avec le cidre et le bouillon, saler, poivrer, cuire environ 1 h 15 à 170 °C.",
+            "Éplucher les pommes, les couper en quartiers et les poêler au beurre en les saupoudrant de sucre.",
+            "Garder les cuisses au chaud, réduire le jus de cuisson, ajouter la crème.",
+            "Dresser les cuisses avec les pommes et napper de sauce."
+          ],
+          "notes": [
+            "Recette prévue pour 6 personnes. Le sucre (25 g) sert aux pommes poêlées : on peut en mettre moins ou s'en passer (adaptation, pas sur la page).",
+            "Conseil de la page : saisir les cuisses avant de les mouiller, cuisson jusqu'à 2 h possible. La page suggère des pommes de terre vapeur."
+          ],
+          "source": {
+            "titre": "750g : Cuisses de canard au cidre",
+            "url": "https://www.750g.com/cuisses-de-canard-au-cidre-r2309.htm",
+            "base": "6 personnes"
+          }
+        },
+        {
+          "id": "2026-50-c12",
+          "type": "Végétarien",
+          "titre": "Dahl de lentilles corail",
+          "appareil": "Casserole",
+          "duree": "40 min",
+          "categorie": "Végétarien",
+          "base": 4,
+          "ingredients": [
+            "250 g de lentilles corail",
+            "1 oignon",
+            "1 gousse d'ail",
+            "1 c. à soupe d'huile de tournesol",
+            "1 c. à café de cumin",
+            "1 c. à café de gingembre moulu",
+            "1 clou de girofle",
+            "1 pincée de piment moulu",
+            "1 c. à café de coriandre moulue",
+            "1 c. à café de cardamome moulue",
+            "1 c. à soupe de concentré de tomate",
+            "15 cl de crème de coco",
+            "60 cl d'eau",
+            "1 c. à café de sel",
+            "1 c. à café de poivre"
+          ],
+          "etapes": [
+            "Faire revenir l'oignon haché avec le cumin dans l'huile quelques minutes.",
+            "Ajouter l'ail, le gingembre, le clou de girofle, le piment, la coriandre et la cardamome.",
+            "Ajouter le concentré de tomate et la crème de coco, mijoter 5 min ; rincer les lentilles.",
+            "Ajouter lentilles, sel, poivre et eau, couvrir et cuire 15 à 20 min après ébullition.",
+            "Retirer le clou de girofle et servir."
+          ],
+          "notes": [
+            "Sans soja. Le piment moulu est à omettre pour un plat sans piquant (la page le dit).",
+            "La page suggère du riz et de la coriandre fraîche."
+          ],
+          "source": {
+            "titre": "Ptitchef : Dahl de lentilles corail facile",
+            "url": "https://www.ptitchef.com/recettes/plat/dahl-de-lentilles-corail-facile-fid-1574896",
+            "base": "4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-c13",
+          "type": "Végétarien",
+          "titre": "Boulettes végétariennes lentilles et ricotta",
+          "appareil": "Poêle",
+          "duree": "35 min (+ 2 h de repos)",
+          "categorie": "Végétarien",
+          "base": 6,
+          "ingredients": [
+            "800 g de lentilles, en conserve et égouttées",
+            "3 œufs",
+            "125 g de chapelure",
+            "150 g de ricotta",
+            "30 g de parmesan râpé",
+            "1 poignée de persil plat, ciselé",
+            "3 c. à soupe d'huile d'olive",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Mixer les lentilles égouttées en purée en gardant quelques morceaux.",
+            "Mélanger tous les ingrédients sauf l'huile dans un grand récipient.",
+            "Former des boulettes de la taille d'une prune et les mettre au frais de 2 h à une nuit.",
+            "Cuire en plusieurs fois dans 2 c. à soupe d'huile à feu moyen, environ 5 min de chaque côté, en rajoutant un peu d'huile entre les fournées."
+          ],
+          "notes": [
+            "Un mixeur est utilisé pour les lentilles. Sel et poivre non précisés sur la page ; la page propose une sauce tomate maison (recette non fournie).",
+            "La page n'a pas testé la cuisson au four."
+          ],
+          "source": {
+            "titre": "Ptitchef : Boulettes végétariennes lentilles ricotta",
+            "url": "https://www.ptitchef.com/recettes/plat/boulettes-vegetariennes-lentilles-ricotta-fid-1560236",
+            "base": "6 personnes"
+          }
+        },
+        {
+          "id": "2026-50-c14",
+          "type": "Végétarien",
+          "titre": "Soufflé de carottes au gouda et au cumin",
+          "appareil": "Four",
+          "duree": "1 h 35",
+          "categorie": "Végétarien",
+          "base": 6,
+          "ingredients": [
+            "6 carottes",
+            "2 pommes de terre",
+            "6 œufs",
+            "50 g de beurre",
+            "50 g de farine",
+            "250 ml de lait",
+            "100 g de gouda au cumin",
+            "Cumin en poudre",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Cuire carottes et pommes de terre épluchées à l'eau environ 20 min et les réduire en purée épaisse.",
+            "Séparer blancs et jaunes ; monter les blancs en neige ferme.",
+            "Faire un roux avec le beurre et la farine, verser le lait peu à peu pour une béchamel, ajouter le gouda en morceaux et les jaunes.",
+            "Mélanger la béchamel à la purée, ajouter le cumin, saler, poivrer, laisser tiédir, puis incorporer délicatement les blancs.",
+            "Verser dans un moule à soufflé beurré et cuire environ 35 min."
+          ],
+          "notes": [
+            "Four à thermostat 7 d'après la page (pas de °C indiqué). Quantité de cumin non précisée.",
+            "Recette prévue pour 6 personnes."
+          ],
+          "source": {
+            "titre": "750g : Soufflé de carottes au gouda au cumin",
+            "url": "https://www.750g.com/souffle-de-carottes-au-gouda-au-cumin-r9905.htm",
+            "base": "6 personnes"
+          }
+        },
+        {
+          "id": "2026-50-c15",
+          "type": "Végétarien",
+          "titre": "Frittata au four aux épinards et à la ricotta",
+          "appareil": "Four",
+          "duree": "1 h",
+          "categorie": "Végétarien",
+          "base": 4,
+          "ingredients": [
+            "500 g d'épinards frais",
+            "1 poireau",
+            "5 œufs",
+            "250 g de ricotta",
+            "100 g d'emmenthal râpé",
+            "3 c. à soupe de parmesan râpé",
+            "2 c. à soupe d'huile d'olive",
+            "Beurre et chapelure pour le plat",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Préchauffer le four à 180 °.",
+            "Faire blondir le blanc de poireau émincé dans l'huile, ajouter les épinards et cuire quelques minutes à feu vif.",
+            "Battre les œufs, ajouter la ricotta écrasée, saler, poivrer, puis les fromages râpés et les épinards pressés et hachés.",
+            "Beurrer un plat, le saupoudrer de chapelure, y verser l'appareil et cuire 30 à 40 min."
+          ],
+          "notes": [
+            "Environ 30 g de protéines par part d'après la page. Pas d'accompagnement indiqué."
+          ],
+          "source": {
+            "titre": "Ptitchef : Frittata au four aux épinards et ricotta",
+            "url": "https://www.ptitchef.com/recettes/plat/frittata-au-four-aux-epinards-et-ricotta-balade-dans-les-mimosas-fid-1367140",
+            "base": "4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-c16",
+          "type": "Asie",
+          "titre": "Bœuf aux oignons à la vietnamienne",
+          "appareil": "Poêle",
+          "duree": "35 min",
+          "categorie": "Asie",
+          "base": 4,
+          "ingredients": [
+            "600 g de rumsteck",
+            "400 g d'oignons",
+            "1 poivron vert",
+            "4 c. à soupe d'huile d'arachide",
+            "1 c. à soupe de nuoc-mâm",
+            "Sel, poivre"
+          ],
+          "etapes": [
+            "Émincer les oignons, couper le poivron en grosses lanières.",
+            "Les faire revenir dans 2 c. à soupe d'huile dans un wok ou une sauteuse, 15 min à feu doux.",
+            "Couper le bœuf en fines lamelles et le saisir 3 min à feu vif dans une poêle avec le reste d'huile, puis le verser sur les légumes.",
+            "Ajouter le nuoc-mâm, poivrer, mijoter 2 min."
+          ],
+          "notes": [
+            "Ni soja, ni piment, ni sucre. La page suggère du riz parfumé ou des nouilles sautées : un autre accompagnement est possible."
+          ],
+          "source": {
+            "titre": "750g : Bœuf aux oignons vietnamien",
+            "url": "https://www.750g.com/boeuf-aux-oignons-vietnamien-r2644.htm",
+            "base": "4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-c17",
+          "type": "Asie",
+          "titre": "Soupe aux crevettes et à la citronnelle",
+          "appareil": "Casserole",
+          "duree": "30 min",
+          "categorie": "Asie",
+          "base": 4,
+          "ingredients": [
+            "400 g de grosses crevettes crues décortiquées",
+            "6 têtes de citronnelle",
+            "2 cm de racine de gingembre",
+            "2 échalotes",
+            "20 feuilles de lime ou de combava",
+            "100 g de champignons parfumés déshydratés",
+            "2 c. à café de saté en poudre",
+            "1 c. à soupe de concentré de tamarin, 1 à 2 selon la page",
+            "1 citron vert",
+            "1 pincée de sucre",
+            "1 c. à soupe de gros sel",
+            "1 l d'eau, 1 à 1,5 l selon la page",
+            "Ciboule, un peu",
+            "Coriandre, un peu",
+            "Huile de sésame toastée, quelques gouttes",
+            "Huile de tournesol, un peu"
+          ],
+          "etapes": [
+            "Couper la citronnelle (têtes et 2 à 3 cm de tige), ôter la première peau. Peler gingembre et échalotes, retirer la nervure des feuilles de lime.",
+            "Mixer citronnelle, gingembre, échalotes et feuilles de lime ; faire revenir ce mélange dans un peu d'huile.",
+            "Ajouter les crevettes, les cuire quelques minutes en mélangeant.",
+            "Couvrir d'eau, ajouter le sel, le sucre, le jus de citron, le saté, le tamarin et les champignons.",
+            "Porter à ébullition puis cuire environ 20 min à feu doux. Servir avec la coriandre hachée et quelques gouttes d'huile de sésame."
+          ],
+          "notes": [
+            "Un mixeur est utilisé pour la base aromatique. Feuilles de lime, champignons déshydratés, saté et tamarin : produits d'épicerie asiatique. La page ne dit pas si le saté est relevé : à goûter. Pas de sauce soja.",
+            "Si pas de coriandre : de la ciboule (page)."
+          ],
+          "source": {
+            "titre": "750g : Soupe aux crevettes et à la citronnelle",
+            "url": "https://www.750g.com/soupe-aux-crevettes-et-a-la-citronnelle-r45031.htm",
+            "base": "4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-c18",
+          "type": "Dessert",
+          "titre": "Flan au skyr",
+          "appareil": "Four",
+          "duree": "12 h 40 (dont une nuit au frais)",
+          "categorie": "Dessert",
+          "base": 4,
+          "ingredients": [
+            "2 œufs",
+            "250 g de skyr",
+            {
+              "t": "0,5 citron, jus et zestes",
+              "e": false
+            },
+            "30 g de maïzena",
+            "50 g de miel",
+            "100 g de fruits rouges, pour le coulis"
+          ],
+          "etapes": [
+            "Mélanger œufs, skyr, jus et zestes du citron, maïzena et miel jusqu'à une pâte lisse.",
+            "Verser dans un moule graissé de 15,5 cm et cuire 30 à 40 min à 180 °C (four préchauffé).",
+            "Laisser une nuit au frais avant de démouler. Servir avec le coulis de fruits rouges mixés et filtrés."
+          ],
+          "notes": [
+            "Seul sucrant : 50 g de miel pour 4 personnes."
+          ],
+          "source": {
+            "titre": "Ptitchef : Flan au skyr, léger et super facile à faire",
+            "url": "https://www.ptitchef.com/recettes/dessert/flan-au-skyr-leger-et-super-facile-a-faire-fid-1582990",
+            "base": "4 personnes"
+          }
+        },
+        {
+          "id": "2026-50-c19",
+          "type": "Dessert",
+          "titre": "Cake à la banane sans sucre ajouté",
+          "appareil": "Four",
+          "duree": "55 min",
+          "categorie": "Dessert",
+          "base": 8,
+          "ingredients": [
+            "4 bananes bien mûres",
+            "150 g de farine de riz",
+            "50 ml de lait",
+            "2 c. à soupe d'huile d'olive",
+            "1 c. à soupe de vinaigre de cidre",
+            "1 c. à café de levure chimique",
+            "1 c. à café de bicarbonate"
+          ],
+          "etapes": [
+            "Préchauffer le four à 180 °C et écraser les bananes à la fourchette.",
+            "Ajouter le lait, la levure, le bicarbonate, l'huile et le vinaigre, mélanger.",
+            "Incorporer la farine peu à peu, verser dans un moule à cake.",
+            "Cuire 45 min, vérifier avec la pointe d'un couteau (elle doit ressortir sèche)."
+          ],
+          "notes": [
+            "Recette prévue pour 8 personnes. Lait végétal ou lait de vache, farine de riz ou de blé d'après la page ; taille du moule non précisée.",
+            "Des commentaires de la page trouvent la mie peu croustillante ; cannelle ou muscade possibles."
+          ],
+          "source": {
+            "titre": "Ptitchef : Cake à la banane sans sucre - Banana bread",
+            "url": "https://www.ptitchef.com/recettes/dessert/cake-a-la-banane-sans-sucre-banana-bread-fid-1574251",
+            "base": "8 personnes"
+          }
+        }
+      ]
     }
   }
 }
